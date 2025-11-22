@@ -1,0 +1,50 @@
+# ShipAny Doc
+
+## Deploy to Cloudflare
+
+ShipAny uses the [OpenNext](https://opennext.js.org/cloudflare) framework, which supports one-click deployment to Cloudflare.
+
+## Using the cloudflare branch[](#using-the-cloudflare-branch)
+
+When developing a new project with ShipAny, if you want to deploy to Cloudflare Workers, it’s recommended to pull the branch, which supports one-click deployment without additional modifications.
+
+If you have previously pulled the project from the branch, you can refer to the deployment process below for necessary modifications to deploy to Cloudflare.
+
+## Deployment Process[](#deployment-process)
+
+1.  Create a file in the project root directory
+
+Update the configurations in the file with production environment settings.
+
+2.  Create a file in the project root directory
+
+Copy the production environment variables configured in to the \[vars\] section in , and modify the project name in
+
+![wrangler](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fwrangler.f5a5ff2e.png&w=3840&q=75)
+
+3.  Deploy to Cloudflare
+
+Run the following command in the project root directory:
+
+Follow the prompts to enter the project name and branch name (main), connect to your Cloudflare account, and wait for the deployment to complete.
+
+![cfdeploy](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcfdeploy.b1ae0c18.png&w=3840&q=75)
+
+4.  Go to the Cloudflare console to see your successfully deployed project
+
+![cfconsole](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcfconsole.d3e0ea2c.png&w=3840&q=75)
+
+5.  Access the project
+
+You can access the project using the default generated domain. Bind a custom domain to officially launch.
+
+![cfpreview](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcfpreview.6e649808.png&w=3840&q=75)
+
+## References[](#references)
+
+-   [Open-Next Documentation](https://opennext.js.org/cloudflare)
+-   [Migrate NextJS Applications from Vercel to Cloudflare](https://idoubi.cc/posts/migrate-to-cloudflare/)
+
+Last updated on June 11, 2025
+
+[Deploy to Vercel](https://docs.shipany.ai/en/deploy/deploy-to-vercel "Deploy to Vercel")[Deploy with Dokploy](https://docs.shipany.ai/en/deploy/deploy-with-dokploy "Deploy with Dokploy")

@@ -1,0 +1,23 @@
+# ShipAny Doc
+
+## User Feedback
+
+ShipAny provides a user feedback component to collect user feedback.
+
+## User Feedback Component[](#user-feedback-component)
+
+The user feedback component is located in the bottom right corner of the page. Clicking it will open a feedback popup.
+
+![feedback](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffeedback.fb67ce02.png&w=3840&q=75)
+
+## How to use[](#how-to-use)
+
+1.  Create a user feedback data table
+2.  Import the component in the page that needs to collect user feedback
+3.  View user feedback in the admin backend
+
+![admin-feedback](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fadmin-feedback.35a5745c.png&w=3840&q=75)
+
+Last updated on April 21, 2025
+
+[Creem](https://docs.shipany.ai/en/features/payment/creem "Creem")[Affiliate](https://docs.shipany.ai/en/features/affiliate "Affiliate")

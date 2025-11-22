@@ -1,0 +1,33 @@
+# ShipAny Doc
+
+## Update Website Agreement
+
+Before officially launching your website, please update the website agreements in the directory according to your website’s services.
+
+## Update Privacy Policy[](#update-privacy-policy)
+
+In Cursor, generate new privacy policy content using the prompt.
+
+Replace the content in the file to update the privacy policy.
+
+![update-privacy](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fupdate-privacy.9c2e0a30.png&w=3840&q=75)
+
+## Update Terms of Service[](#update-terms-of-service)
+
+In Cursor, generate new terms of service content using the prompt.
+
+Replace the content in the file to update the terms of service.
+
+![update-terms](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fupdate-terms.4864145a.png&w=3840&q=75)
+
+## Update Route Configuration[](#update-route-configuration)
+
+> The privacy policy and terms of service of the website are defaulted in the directory and do not support multiple languages. Accessible through the /privacy-policy and /terms-of-service root paths. If you want to support multiple languages, you can move the content in the directory to the directory. You can access the privacy policy and terms of service in the corresponding language through /zh/privacy-policy and /zh/terms-of-service.
+
+You need to modify the route configuration in the file:
+
+![update-middleware](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fupdate-middleware.8b6c975e.png&w=3840&q=75)
+
+Last updated on January 5, 2025
+
+[API Call](https://docs.shipany.ai/en/tutorials/api-call "API Call")

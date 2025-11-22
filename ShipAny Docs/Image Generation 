@@ -1,0 +1,67 @@
+# ShipAny Doc
+
+## Image Generation
+
+ShipAny uses [ai-sdk](https://sdk.vercel.ai/docs/introduction) as its foundation library, combined with custom Providers to support mainstream image generation models.
+
+## Using OpenAI’s Image Models[](#using-openais-image-models)
+
+Using OpenAI’s model to generate images:
+
+First, you need to add funds to your [OpenAI Platform](https://platform.openai.com/settings/organization/api-keys) account and create an API Key.
+
+1.  Set environment variables
+2.  Generate images
+
+For supported parameters, refer to [OpenAI Image Generation API documentation](https://platform.openai.com/docs/api-reference/images)
+
+3.  Preview result
+
+![openai-image](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fopenai-image.bf4f742a.png&w=3840&q=75)
+
+## Using Image Models from Replicate[](#using-image-models-from-replicate)
+
+First, you need to link a credit card on [Replicate](https://replicate.com/account/api-tokens) and create an API Token.
+
+1.  Set environment variables
+2.  Generate images
+
+Choose an image generation model from the [Replicate Model Hub](https://replicate.com/explore) and copy the model name.
+
+For supported parameters, refer to the chosen model’s [API documentation](https://replicate.com/black-forest-labs/flux-1.1-pro/api/schema#input-schema)
+
+3.  Preview result
+
+![replicate-image](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Freplicate-image.c3aefec9.png&w=3840&q=75)
+
+## Using Kling AI’s Image Models[](#using-kling-ais-image-models)
+
+First, you need to add funds to [Kling AI](https://klingai.com/dev-center) Image Generation API and [create an API Key](https://console.klingai.com/console/access-control/accesskey-management).
+
+1.  Set environment variables
+2.  Generate images
+
+> Note: Here we’re using ShipAny’s custom Provider: , which has a different import path from the providers under .
+
+For supported parameters, refer to [Kling Image Generation API documentation](https://docs.qingque.cn/d/home/eZQCQxBrX8eeImjK6Ddz5iOi5?identityId=1oEG9JKKMFv#section=h.mavq1u5auoy7)
+
+3.  Preview result
+
+![kling-image](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fkling-image.2bec63d9.png&w=3840&q=75)
+
+## Saving Images to Local Files[](#saving-images-to-local-files)
+
+Images generated through are returned as an array of encoded strings.
+
+You can refer to the code below to save the image content to local files.
+
+## References[](#references)
+
+-   [ai-sdk generateImage](https://sdk.vercel.ai/docs/reference/ai-sdk-core/generate-image)
+-   [OpenAI Image Generation](https://platform.openai.com/docs/api-reference/images)
+-   [Kling AI Documentation](https://docs.qingque.cn/d/home/eZQAmVjsdCh45-NZ2-_XyYRmG)
+-   [Replicate Docs](https://replicate.com/docs)
+
+Last updated on January 13, 2025
+
+[Add Table](https://docs.shipany.ai/en/admin-system/new-table "Add Table")[Video Generation](https://docs.shipany.ai/en/ai-integrations/video-generation "Video Generation")

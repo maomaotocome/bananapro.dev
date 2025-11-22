@@ -1,0 +1,555 @@
+[
+
+![ShipAny Logo](https://shipany.ai/logo1.png)ShipAny Docs
+
+](https://docs.shipany.ai/)
+
+⌘K
+
+[Get ShipAny](https://shipany.ai)
+
+⌘K
+
+-   [Get Started](https://docs.shipany.ai/en)
+-   Guide
+    
+      -   [Prerequisites](https://docs.shipany.ai/en/guide/good-to-know)
+      -   [What's New](https://docs.shipany.ai/en/guide/what-is-new)
+      -   [FAQ](https://docs.shipany.ai/en/guide/faq)
+    
+-   Features
+    
+      -   [Database](https://docs.shipany.ai/en/features/database)
+      -   [OAuth](https://docs.shipany.ai/en/features/oauth)
+      -   [Analytics](https://docs.shipany.ai/en/features/analytics)
+      -   [i18n](https://docs.shipany.ai/en/features/i18n)
+      -   [Storage](https://docs.shipany.ai/en/features/storage)
+      -   [SEO](https://docs.shipany.ai/en/features/seo)
+      -   [Blog](https://docs.shipany.ai/en/features/blog)
+      -   Email
+          
+              -   [Resend](https://docs.shipany.ai/en/features/email/resend)
+          
+      -   Payment
+          
+              -   [Stripe](https://docs.shipany.ai/en/features/payment/stripe)
+              -   [Creem](https://docs.shipany.ai/en/features/payment/creem)
+          
+      -   [Feedback](https://docs.shipany.ai/en/features/feedback)
+      -   [Affiliate](https://docs.shipany.ai/en/features/affiliate)
+      -   [Emails](https://docs.shipany.ai/en/features/emails)
+    
+-   User Console
+    
+      -   [User Console](https://docs.shipany.ai/en/user-console/console)
+      -   [New Table](https://docs.shipany.ai/en/user-console/new-table)
+      -   [API Keys](https://docs.shipany.ai/en/user-console/api-keys)
+      -   [Credits](https://docs.shipany.ai/en/user-console/credits)
+    
+-   Admin System
+    
+      -   [Admin Config](https://docs.shipany.ai/en/admin-system/admin)
+      -   [Admin Layout](https://docs.shipany.ai/en/admin-system/layout)
+      -   [Add Table](https://docs.shipany.ai/en/admin-system/new-table)
+    
+-   AI Integrations
+    
+      -   [Image Generation](https://docs.shipany.ai/en/ai-integrations/image-generation)
+      -   [Video Generation](https://docs.shipany.ai/en/ai-integrations/video-generation)
+      -   [Text Generation](https://docs.shipany.ai/en/ai-integrations/text-generation)
+      -   [Chat Completions](https://docs.shipany.ai/en/ai-integrations/chat-completions)
+      -   [Text to Speech](https://docs.shipany.ai/en/ai-integrations/text-to-speech)
+    
+-   Components
+    
+      -   [Header](https://docs.shipany.ai/en/components/header)
+      -   [Hero](https://docs.shipany.ai/en/components/hero)
+      -   [Feature](https://docs.shipany.ai/en/components/feature)
+      -   [Showcase](https://docs.shipany.ai/en/components/showcase)
+      -   [Pricing](https://docs.shipany.ai/en/components/pricing)
+      -   [Testimonial](https://docs.shipany.ai/en/components/testimonial)
+      -   [FAQ](https://docs.shipany.ai/en/components/faq)
+      -   [CTA](https://docs.shipany.ai/en/components/cta)
+      -   [Footer](https://docs.shipany.ai/en/components/footer)
+    
+-   deploy
+    
+      -   [Deploy to Vercel](https://docs.shipany.ai/en/deploy/deploy-to-vercel)
+      -   [Deploy to Cloudflare](https://docs.shipany.ai/en/deploy/deploy-to-cloudflare)
+      -   [Deploy with Dokploy](https://docs.shipany.ai/en/deploy/deploy-with-dokploy)
+    
+-   tutorials
+    
+      -   [Customize Landing Page](https://docs.shipany.ai/en/tutorials/customize-landing-page)
+      -   [New Page](https://docs.shipany.ai/en/tutorials/new-page)
+      -   [New Components](https://docs.shipany.ai/en/tutorials/new-components)
+      -   [API Call](https://docs.shipany.ai/en/tutorials/api-call)
+      -   [Edit Agreement](https://docs.shipany.ai/en/tutorials/edit-agreement)
+
+English
+
+System
+
+On This Page
+
+-   [Get ShipAny Code](#get-shipany-code)
+-   [Local Development](#local-development)
+-   [Clone the Project Code](#clone-the-project-code)
+-   [Install the Project](#install-the-project)
+-   [Development & Debugging](#development--debugging)
+-   [Customization](#customization)
+-   [Change Website Colors](#change-website-colors)
+-   [Edit Landing Page Content](#edit-landing-page-content)
+-   [Edit Website Localization Text](#edit-website-localization-text)
+-   [Edit Website Policies](#edit-website-policies)
+-   [Change Website Logo and Icon](#change-website-logo-and-icon)
+-   [Edit Sitemap](#edit-sitemap)
+-   [Edit Configuration](#edit-configuration)
+-   [Project Checklist](#project-checklist)
+-   [Submit Code](#submit-code)
+-   [Deploy Online](#deploy-online)
+
+Scroll to top
+
+Get Started
+
+> Thank you for choosing ShipAny, a NextJS development framework for rapidly building AI SaaS projects.
+
+## Get ShipAny Code[](#get-shipany-code)
+
+1.  Place an order on the ShipAny official website
+
+[https://shipany.ai/pricing](https://shipany.ai/pricing)
+
+2.  After payment, go to the order center
+
+[https://shipany.ai/my-orders](https://shipany.ai/my-orders)
+
+Select your order to activate it.
+
+3.  Bind your Github Username to activate
+
+![activate](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Factivate.0379e322.png&w=3840&q=75)
+
+4.  After successful activation, you will receive an invitation in your Github notification center. Click the invitation link to join the ShipAny code repository.
+
+## Local Development[](#local-development)
+
+### Clone the Project Code[](#clone-the-project-code)
+
+1.  Go to the ShipAny code repository (If you haven’t joined the repository, you will see a 404 page)
+
+[https://github.com/shipanyai/shipany-template-one](https://github.com/shipanyai/shipany-template-one)
+
+2.  Choose a git clone method, or directly download the source code to your local computer
+
+![ssh-clone-project](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fssh-clone-project.49cbcc7a.png&w=3840&q=75)
+
+Clone the code:
+
+```
+git clone git@github.com:shipanyai/shipany-template-one.git my-shipany-project
+```
+
+### Install the Project[](#install-the-project)
+
+1.  Enter the project root directory
+
+```
+cd my-shipany-project
+```
+
+2.  Install project dependencies
+
+```
+pnpm install
+```
+
+### Development & Debugging[](#development--debugging)
+
+1.  Copy the environment variable configuration file
+
+```
+cp .env.example .env.development
+```
+
+2.  Start the development server
+
+```
+pnpm dev
+```
+
+![pnpm-dev](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpnpm-dev2.9b93dbea.png&w=3840&q=75)
+
+3.  Local Preview
+
+Open [http://localhost:3000](http://localhost:3000) in your browser to preview your project
+
+![preview](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpreview2.772f664d.png&w=3840&q=75)
+
+## Customization[](#customization)
+
+### Change Website Colors[](#change-website-colors)
+
+1.  Choose a shadcn theme editor
+-   [tweakcn](https://tweakcn.com/editor/theme)
+-   [shadcn themes](https://ui.shadcn.com/themes)
+2.  Create a custom theme color scheme for your project:
+
+![theme-generator](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftheme-generator2.670d0998.png&w=3840&q=75)
+
+> ShipAny uses tailwindcss4. Please use the oklch color format and copy the theme styles.
+
+3.  Paste the theme styles into the project file: 
+    ```
+    src/app/theme.css
+    ```
+
+![theme-css](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftheme2.a90f923f.png&w=3840&q=75)
+
+4.  Revisit the project preview page to see your customized theme
+
+![theme-preview](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftheme-preview2.9cd10268.png&w=3840&q=75)
+
+### Edit Landing Page Content[](#edit-landing-page-content)
+
+1.  Open the landing page content file: 
+    ```
+    src/i18n/pages/landing/en.json
+    ```
+    
+2.  Use AI to help generate new landing page content
+
+Prompt example:
+
+```
+I want to build a landing page for my product named "Flux AI Image Generator", please update the landing page json file, content reference @Web @https://www.flux.ai/
+```
+
+3.  Replace the default content with the AI-generated content
+
+![update-landing](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fupdate-landing2.4a31b398.png&w=3840&q=75)
+
+4.  Preview the new landing page
+
+![new-landing](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnew-landing2.ca5d02dc.png&w=3840&q=75)
+
+5.  Update other landing page content files
+
+Update all files under 
+```
+src/i18n/pages/landing
+```
+ as needed.
+
+### Edit Website Localization Text[](#edit-website-localization-text)
+
+1.  Open the website localization file: 
+    ```
+    src/i18n/messages/en.json
+    ```
+    
+2.  Use AI to generate new content
+
+Prompt example:
+
+```
+update content of this file, for my new project "Flux AI", which is an AI Image Generator, with keywords "flux ai, ai image generator"
+```
+
+3.  Update all file contents
+
+Update all files under 
+```
+src/i18n/messages
+```
+ according to your website information.
+
+### Edit Website Policies[](#edit-website-policies)
+
+Before launching your website, please update the website policies according to the services you provide.
+
+The policy files are located in the 
+```
+src/app/(legal)
+```
+ directory.
+
+1.  Update Privacy Policy
+
+Use AI to generate a new privacy policy.
+
+Prompt example:
+
+```
+update privacy-policy according to landing page content @en.json
+with brand name "ShipAny", domain "shipany.ai", contact email is "support@shipany.ai"
+```
+
+Replace the content in 
+```
+src/app/(legal)/privacy-policy/page.mdx
+```
+ with the new privacy policy.
+
+2.  Update Terms of Service
+
+Use AI to generate new terms of service.
+
+Prompt example:
+
+```
+update terms-of-service according to landing page content @en.json
+with brand name "ShipAny", domain "shipany.ai", contact email is "support@shipany.ai"
+```
+
+Replace the content in 
+```
+src/app/(legal)/terms-of-service/page.mdx
+```
+ with the new terms of service.
+
+### Change Website Logo and Icon[](#change-website-logo-and-icon)
+
+Generate Logo and Icon images for your website, and replace 
+```
+public/logo.png
+```
+ and 
+```
+public/favicon.ico
+```
+ respectively.
+
+Recommended logo generation sites:
+
+-   Design
+-   [LogoFast](https://shipfa.st/tools/logo-fast)
+-   [logosc](https://www.logosc.cn/)
+
+### Edit Sitemap[](#edit-sitemap)
+
+The sitemap file is located at: 
+```
+public/sitemap.xml
+```
+, with the default content as follows:
+
+```
+<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://shipany.ai/</loc>
+    <lastmod>2024-12-24T10:00:00+00:00</lastmod>
+  </url>
+</urlset>
+```
+
+Please update this file according to your website’s online domain and the page paths you want to expose to search engines.
+
+### Edit Configuration[](#edit-configuration)
+
+The development environment config file is 
+```
+.env.development
+```
+, and the production environment config file is 
+```
+.env.production
+```
+.
+
+Please configure these two files according to your project. Reference:
+
+-   [Database Config](https://docs.shipany.ai/features/database)
+-   [Authentication](https://docs.shipany.ai/features/oauth)
+-   [Analytics](https://docs.shipany.ai/features/analytics)
+-   [Payments](https://docs.shipany.ai/features/payments)
+-   [File Storage](https://docs.shipany.ai/features/storage)
+
+```
+# -----------------------------------------------------------------------------
+# Web Information
+# -----------------------------------------------------------------------------
+NEXT_PUBLIC_WEB_URL = "http://localhost:3000"
+NEXT_PUBLIC_PROJECT_NAME = "ShipAny"
+# -----------------------------------------------------------------------------
+# Database with Supabase
+# -----------------------------------------------------------------------------
+# https://supabase.com/docs/guides/getting-started/quickstarts/nextjs
+# Set your Supabase DATABASE_URL
+DATABASE_URL = ""
+# -----------------------------------------------------------------------------
+# Auth with next-auth
+# https://authjs.dev/getting-started/installation?framework=Next.js
+# Set your Auth URL and Secret
+# Secret can be generated with `openssl rand -base64 32`
+# -----------------------------------------------------------------------------
+AUTH_SECRET = "Zt3BXVudzzRq2R2WBqhwRy1dNMq48Gg9zKAYq7YwSL0="
+AUTH_URL = "http://localhost:3000/api/auth"
+AUTH_TRUST_HOST = true
+# Google Auth
+# https://authjs.dev/getting-started/providers/google
+AUTH_GOOGLE_ID = ""
+AUTH_GOOGLE_SECRET = ""
+NEXT_PUBLIC_AUTH_GOOGLE_ID = ""
+NEXT_PUBLIC_AUTH_GOOGLE_ENABLED = "false"
+NEXT_PUBLIC_AUTH_GOOGLE_ONE_TAP_ENABLED = "false"
+# Github Auth
+# https://authjs.dev/getting-started/providers/github
+AUTH_GITHUB_ID = ""
+AUTH_GITHUB_SECRET = ""
+NEXT_PUBLIC_AUTH_GITHUB_ENABLED = "false"
+# -----------------------------------------------------------------------------
+# Analytics with Google Analytics
+# https://analytics.google.com
+# -----------------------------------------------------------------------------
+NEXT_PUBLIC_GOOGLE_ANALYTICS_ID = ""
+# -----------------------------------------------------------------------------
+# Analytics with OpenPanel
+# https://openpanel.dev
+# -----------------------------------------------------------------------------
+NEXT_PUBLIC_OPENPANEL_CLIENT_ID = ""
+# Analytics with Plausible
+# https://plausible.io/
+NEXT_PUBLIC_PLAUSIBLE_DOMAIN = ""
+NEXT_PUBLIC_PLAUSIBLE_SCRIPT_URL = ""
+# -----------------------------------------------------------------------------
+# Payment with Stripe
+# https://docs.stripe.com/keys
+# -----------------------------------------------------------------------------
+STRIPE_PUBLIC_KEY = ""
+STRIPE_PRIVATE_KEY = ""
+STRIPE_WEBHOOK_SECRET = ""
+NEXT_PUBLIC_PAY_SUCCESS_URL = "http://localhost:3000/my-orders"
+NEXT_PUBLIC_PAY_FAIL_URL = "http://localhost:3000/#pricing"
+NEXT_PUBLIC_PAY_CANCEL_URL = "http://localhost:3000/#pricing"
+NEXT_PUBLIC_LOCALE_DETECTION = "false"
+ADMIN_EMAILS = ""
+NEXT_PUBLIC_DEFAULT_THEME = "light"
+# -----------------------------------------------------------------------------
+# Storage with aws s3 sdk
+# https://docs.aws.amazon.com/s3/index.html
+# -----------------------------------------------------------------------------
+STORAGE_ENDPOINT = ""
+STORAGE_REGION = ""
+STORAGE_ACCESS_KEY = ""
+STORAGE_SECRET_KEY = ""
+STORAGE_BUCKET = ""
+STORAGE_DOMAIN = ""
+# Google Adsence Code
+# https://adsense.com/
+NEXT_PUBLIC_GOOGLE_ADCODE = ""
+```
+
+## Project Checklist[](#project-checklist)
+
+Before submitting your project code, please check if the following items have been updated according to your actual situation.
+
+-   [ ]  Change website colors. 
+    ```
+    src/app/theme.css
+    ```
+    
+-   [ ]  Edit landing page content. 
+    ```
+    src/i18n/pages/landing/*.json
+    ```
+    
+-   [ ]  Edit localization text. 
+    ```
+    src/i18n/messages/*.json
+    ```
+    
+-   [ ]  Edit website policies. 
+    ```
+    src/app/(legal)/**/page.mdx
+    ```
+    
+-   [ ]  Change website Logo and Icon. 
+    ```
+    public/logo.png
+    ```
+    , 
+    ```
+    public/favicon.ico
+    ```
+    
+-   [ ]  Edit sitemap. 
+    ```
+    public/sitemap.xml
+    ```
+    
+-   [ ]  Edit configuration. 
+    ```
+    .env.development
+    ```
+    , 
+    ```
+    .env.production
+    ```
+
+## Submit Code[](#submit-code)
+
+1.  Create a Github repository
+
+> Be sure to choose a private repository. Do not publish ShipAny’s code publicly to prevent piracy.
+
+![create-project](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcreate-project.d6d5c257.png&w=3840&q=75)
+
+2.  Submit your modified project code to your Github repository
+
+```
+git remote set-url origin https://github.com/your-username/your-project-name.git
+git add .
+git commit -m "update landing page"
+git push origin main
+```
+
+## Deploy Online[](#deploy-online)
+
+You can refer to the following steps to quickly deploy your project online using [Vercel](https://vercel.com/).
+
+Other deployment methods:
+
+-   [Deploy to Cloudflare](https://docs.shipany.ai/deploy/deploy-to-cloudflare)
+-   [Deploy with Dokploy](https://docs.shipany.ai/deploy/deploy-with-dokploy)
+1.  Create a new project in the Vercel console, import your code repository, and deploy with one click
+
+![vercel-new-project](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvercel-new-project.82a1d19e.png&w=3840&q=75)
+
+2.  After the build is complete, you can see your project in the Vercel console
+
+![vercel-console](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvercel-console.08852118.png&w=3840&q=75)
+
+3.  Open the domain to access your project
+
+![vercel-preview](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvercel-preview.8a626c19.png&w=3840&q=75)
+
+Last updated on July 3, 2025
+
+[Prerequisites](https://docs.shipany.ai/en/guide/good-to-know "Prerequisites")
+
+English
+
+System
+
+---
+
+Copyright © 2025 [ShipAny](https://shipany.ai). All Rights Reserved.
+
+×
+
+拖拽到此处完成下载
+
+图片将完成下载
+
+AIX智能下载器
+
+![activate](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Factivate.0379e322.png&w=3840&q=75)
+
+![ssh-clone-project](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fssh-clone-project.49cbcc7a.png&w=3840&q=75)
+
+![pnpm-dev](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpnpm-dev2.9b93dbea.png&w=3840&q=75)
+
+![preview](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpreview2.772f664d.png&w=3840&q=75)

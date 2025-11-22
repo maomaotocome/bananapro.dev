@@ -1,0 +1,99 @@
+# ShipAny Doc
+
+## Prerequisites
+
+## What is ShipAny[](#what-is-shipany)
+
+ShipAny is an AI SaaS development framework based on NextJS, with built-in rich components and AI SDKs to help you quickly complete AI SaaS project development.
+
+## What features does ShipAny framework include[](#what-features-does-shipany-framework-include)
+
+Core Features
+
+-   A beautiful Landing Page
+-   20+ page components
+-   User authentication (Google login / Github login)
+-   Analytics (Google Analytics / OpenPanel)
+-   i18n multilingual support
+-   Data storage (based on Supabase)
+-   Payment (based on Stripe)
+-   Deployment (supports Vercel / Cloudflare)
+
+Admin Dashboard
+
+-   User management
+-   User credits management
+-   Payment order management
+-   API Keys management
+-   CMS (Content Management System)
+
+AI SDK
+
+-   Kailin AI video generation
+-   Dall-E image generation
+-   OpenAI Chat Completion
+-   OpenAI TTS
+
+> Other requirements can be submitted via [Github Issues](https://github.com/shipanyai/shipany-template-one/issues), and will be supported based on priority.
+
+## Technical Dependencies[](#technical-dependencies)
+
+ShipAny is built on the NextJS framework and uses many popular technical components and cloud services.
+
+To ensure you can fully utilize ShipAny’s complete functionality, please familiarize yourself with the following technologies/components or cloud services:
+
+Technologies/Components
+
+-   [NextJS](https://nextjs.org/docs) Full-stack development framework
+-   [TailwindCSS](https://tailwindcss.com/) CSS styling framework
+-   [Shadcn/UI](https://ui.shadcn.com/docs) UI component library
+-   [next-intl](https://next-intl.dev/) i18n multilingual support
+-   [next-auth](https://authjs.dev/) Authentication
+
+Cloud Services
+
+-   [Supabase](https://supabase.com/) Cloud database
+-   [Stripe](https://stripe.com/) Payment platform
+-   [Google Analytics](https://analytics.google.com/) Analytics
+-   [OpenPanel](https://openpanel.dev/) Analytics
+
+## Environment Requirements[](#environment-requirements)
+
+To ensure you can successfully run and develop ShipAny locally, please install the necessary environment on your computer.
+
+Here are the recommended environment configurations for Mac systems:
+
+1.  Use [fnm](https://github.com/Schniz/fnm) for NodeJS version management
+
+Recommended versions for NodeJS and npm:
+
+2.  Use [pnpm](https://pnpm.io/installation) for package management
+
+Install pnpm globally:
+
+Recommended version for pnpm:
+
+3.  Install [git](https://git-scm.com/downloads) and configure [ssh key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh) to ensure you can access your Github repository
+
+> For other operating systems, please search for corresponding environment configuration methods. Before running ShipAny code, please ensure that nodejs and pnpm are installed in your computer environment.
+
+## AI Tools[](#ai-tools)
+
+To better understand the ShipAny framework and develop projects more efficiently, we recommend using the following AI tools:
+
+-   [Cursor](https://www.cursor.com/) AI Editor
+-   [Windsurf](https://codeium.com/windsurf) AI Editor
+-   [v0](https://v0.dev/) Generate UI Components
+-   [Claude](https://claude.ai/) AI Chat
+-   [ThinkAny](https://thinkany.ai/) AI Search
+
+## AI Editor Plugins[](#ai-editor-plugins)
+
+To better format code and debug interfaces, we recommend installing the following plugins in VS Code / Cursor / Windsurf:
+
+-   [REST Client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client) Interface Debugging
+-   [Prettier - Code formatter](https://marketplace.cursorapi.com/items?itemName=esbenp.prettier-vscode) Code Formatting
+
+Last updated on July 3, 2025
+
+[Get Started](https://docs.shipany.ai/en "Get Started")[What's New](https://docs.shipany.ai/en/guide/what-is-new "What's New")

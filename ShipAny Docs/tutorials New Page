@@ -1,0 +1,27 @@
+# ShipAny Doc
+
+## Creating New Pages
+
+## How to Create New Pages[](#how-to-create-new-pages)
+
+> Creating new pages in ShipAny follows the same rules as creating pages in the NextJS framework [creating new pages](https://nextjs.org/docs/14/app/building-your-application/routing/pages-and-layouts).
+
+1.  Create a new folder in the directory, create a file, and add the content for the new page:
+
+![new-page](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnew-page.b1a8f925.png&w=3840&q=75)
+
+2.  Visit the new page’s URL in your browser to see the rendered content:
+
+![new-page-preview](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnew-page-preview.a59b0ae5.png&w=3840&q=75)
+
+The new page will reuse the layout defined in , displaying the Header and Footer by default.
+
+If you want your new page to have a different layout, you’ll need to create a new Layout file. For detailed steps, refer to the [NextJS Layout documentation](https://nextjs.org/docs/14/app/building-your-application/routing/pages-and-layouts)
+
+## References[](#references)
+
+-   [NextJS Pages and Layouts](https://nextjs.org/docs/14/app/building-your-application/routing/pages-and-layouts)
+
+Last updated on January 5, 2025
+
+[Customize Landing Page](https://docs.shipany.ai/en/tutorials/customize-landing-page "Customize Landing Page")[New Components](https://docs.shipany.ai/en/tutorials/new-components "New Components")

@@ -1,0 +1,51 @@
+# ShipAny Doc
+
+## Internationalization
+
+ShipAny uses [next-intl](https://next-intl.dev/) for built-in internationalization support. It can be enabled with simple configuration.
+
+## Project Internationalization[](#project-internationalization)
+
+Project internationalization includes page titles, SEO information, login form text, and other content visible after launching the ShipAny project.
+
+In the directory, configure page content through files. By default, Chinese and English are supported. In the directory, you can find and files. Before project deployment, modify the content to match your project’s requirements.
+
+You can use AI to help generate content:
+
+![i18n-message](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fi18n-message.af671955.png&w=3840&q=75)
+
+## Landing Page Internationalization[](#landing-page-internationalization)
+
+Landing page content is configured in the directory through files.
+
+By default, and files are supported. Before project deployment, modify the content to match your project’s requirements.
+
+Reference Prompt:
+
+![update-landing](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fupdate-landing.7df8df29.png&w=3840&q=75)
+
+## Supporting More Languages[](#supporting-more-languages)
+
+In addition to the default and , if you need to support more languages like Japanese (), Korean (), French (), etc., you can follow these steps for multi-language configuration:
+
+1.  Add corresponding language files like , , etc. in both the directory and directory.
+    
+2.  Modify the file to add support for more languages
+
+![i18n-locales](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fi18n-locales.89ec7d07.png&w=3840&q=75)
+
+3.  Modify the file to add support for more languages
+
+![i18n-mid](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fi18n-mid.880a82eb.png&w=3840&q=75)
+
+4.  Preview the website to see the new languages supported
+
+![i18n-preview](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fi18n-preview.6e21d77a.png&w=3840&q=75)
+
+## References[](#references)
+
+[next-intl](https://next-intl.dev/)
+
+Last updated on January 9, 2025
+
+[Analytics](https://docs.shipany.ai/en/features/analytics "Analytics")[Storage](https://docs.shipany.ai/en/features/storage "Storage")

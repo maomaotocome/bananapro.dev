@@ -1,0 +1,21 @@
+# ShipAny Doc
+
+## FAQ
+
+## How to sync the latest ShipAny code[](#how-to-sync-the-latest-shipany-code)
+
+1.  Create a new local branch to backup the current main branch code
+2.  Sync upstream repository code
+3.  Manually resolve conflicts
+
+The pulled upstream code may conflict with your local modifications and needs to be resolved manually.
+
+4.  Verify compilation
+
+After resolving conflicts, it’s recommended to verify the local compilation to ensure the project runs normally and there are no compilation errors.
+
+5.  Save and commit the merged code
+
+Last updated on July 3, 2025
+
+[What's New](https://docs.shipany.ai/en/guide/what-is-new "What's New")[Database](https://docs.shipany.ai/en/features/database "Database")

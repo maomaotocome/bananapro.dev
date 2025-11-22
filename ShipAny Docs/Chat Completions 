@@ -1,0 +1,41 @@
+# ShipAny Doc
+
+## Chat Completions
+
+ShipAny supports popular AI text generation models available in the market.
+
+## Using OpenAI Models[](#using-openai-models)
+
+1.  First, register an account on [OpenAI](https://platform.openai.com/docs/guides/text-generation) platform and generate an API Key
+    
+2.  Configure OpenAI API Key
+3.  Select an OpenAI model to generate text
+
+## Using OpenAI API Compatible Models[](#using-openai-api-compatible-models)
+
+Most AI text models in the market are compatible with OpenAI’s API interface. You only need to change the API prefix and API Key to make calls using OpenAI’s API parameter conventions.
+
+Taking [Zhipu AI](https://bigmodel.cn/) as an example, here’s how to generate text using an OpenAI API compatible model:
+
+1.  First, generate the corresponding API Key on the open platform
+    
+2.  Configure OpenAI API compatible parameters
+3.  Generate text
+
+## Using Aggregated Models on OpenRouter[](#using-aggregated-models-on-openrouter)
+
+1.  First, register an account on [OpenRouter](https://openrouter.ai/models) platform, link a bank card to purchase credits, and generate an API Key
+    
+2.  Set the OpenRouter API Key in the configuration file
+3.  Select a model on OpenRouter to generate text
+
+## API Call Reference Code[](#api-call-reference-code)
+
+## References[](#references)
+
+-   [AI SDK Generate Text](https://sdk.vercel.ai/docs/ai-sdk-core/generating-text)
+-   [AI SDK Provider](https://sdk.vercel.ai/providers/openai-compatible-providers/perplexity)
+
+Last updated on January 24, 2025
+
+[Text Generation](https://docs.shipany.ai/en/ai-integrations/text-generation "Text Generation")[Text to Speech](https://docs.shipany.ai/en/ai-integrations/text-to-speech "Text to Speech")

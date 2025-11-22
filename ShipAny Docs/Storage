@@ -1,0 +1,33 @@
+# ShipAny Doc
+
+## Storage
+
+ShipAny supports uploading files to AWS S3-compatible storage systems, such as AWS S3 / Cloudflare R2 / Tencent Cloud COS, etc.
+
+## Configure Cloud Storage[](#configure-cloud-storage)
+
+Choose your cloud storage platform, create a bucket, and set up access keys and access domain.
+
+Then fill in the relevant parameters in your project’s configuration file:
+
+## Upload AI Images to Cloud Storage[](#upload-ai-images-to-cloud-storage)
+
+Upload [AI-generated images](https://docs.shipany.ai/en/ai-integrations/image-generation) (returned base64 data) to cloud storage.
+
+> The body parameter accepted by uploadFile is of Buffer type. You can pass a file Buffer downloaded from a URL or a Buffer read from a local file.
+
+## Read Local Files and Upload to Cloud Storage[](#read-local-files-and-upload-to-cloud-storage)
+
+> Note: path and readFile cannot be used in edge runtime, so when deploying on Cloudflare, you cannot read local files.
+
+## Download Remote Images and Upload to Cloud Storage[](#download-remote-images-and-upload-to-cloud-storage)
+
+Given a remote image URL, download the image and upload it to cloud storage.
+
+## References[](#references)
+
+-   [AWS S3-compatible Storage Systems](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-compatible-endpoints.html)
+
+Last updated on February 2, 2025
+
+[i18n](https://docs.shipany.ai/en/features/i18n "i18n")[SEO](https://docs.shipany.ai/en/features/seo "SEO")

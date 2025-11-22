@@ -1,0 +1,52 @@
+# ShipAny Doc
+
+## Adding Table Views
+
+ShipAny has a built-in table view component that makes it easy to render a table view for displaying various types of data.
+
+For example, user lists / order lists / point records, etc.
+
+## Creating a New Table View[](#creating-a-new-table-view)
+
+The following steps demonstrate how to quickly render a table view in the user center to display a list of user payment orders.
+
+1.  First, implement a method in the layer to get the user’s order list from the database
+2.  Create a new page in the user center module to get the logged-in user information
+
+The method can get the current logged-in user’s uuid from the session.
+
+If the user is not logged in, they will be redirected to the login page.
+
+Preview the new page to see the logged-in user’s uuid.
+
+![user-console-new-page-show](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fuser-console-new-page-show.482beafe.png&w=3840&q=75)
+
+3.  Define the table view headers
+
+In the page file:
+
+Define the headers to display ,
+
+Import the table view component:
+
+Display the headers:
+
+Complete code:
+
+Preview effect:
+
+![user-console-table-column](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fuser-console-table-column.4c5a2d9d.png&w=3840&q=75)
+
+4.  Display data in the table view
+
+Call the data reading function implemented in step 1 and pass the retrieved data to the table view component for display.
+
+Complete code:
+
+Preview effect:
+
+![user-orders](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fuser-orders.4fe9552d.png&w=3840&q=75)
+
+Last updated on January 13, 2025
+
+[User Console](https://docs.shipany.ai/en/user-console/console "User Console")[API Keys](https://docs.shipany.ai/en/user-console/api-keys "API Keys")

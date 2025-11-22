@@ -1,0 +1,131 @@
+# ShipAny Doc
+
+## Creem
+
+ShipAny supports using [Creem](https://www.creem.io/) for payments, which can be used for product payments, membership subscriptions, credit purchases, and other scenarios.
+
+## Creem Setup[](#creem-setup)
+
+1.  Register a [Creem](https://www.creem.io/) account
+2.  Create a store in the Creem dashboard [create store](https://www.creem.io/dashboard)
+3.  Select the store and [set up store business information](https://www.creem.io/dashboard/settings/general)
+4.  Generate API keys in the Creem developer center [generate API keys](https://www.creem.io/dashboard/developers)
+5.  Create products in the Creem dashboard [create products](https://www.creem.io/dashboard/products)
+
+## ShipAny Configuration[](#shipany-configuration)
+
+Fill in the Creem-related configuration information in the ShipAny project configuration file.
+
+-   Development environment configuration file
+-   Production environment configuration file /
+-   The page path to redirect to after successful payment
+-   The page path to redirect to after failed payment
+-   The page path to redirect to after cancelled payment
+
+Page paths can be filled with relative paths or absolute paths. If a relative path is filled, it will automatically concatenate with the website address configured in and include multi-language parameters when redirecting.
+
+For example, according to the above configuration, the redirect path after successful payment on the Chinese page is:
+
+-   Payment provider, default is , if you need to use Creem payment, please set it to
+-   Environment, use for testing, use for production
+-   Creem API key, use different keys for different environments
+-   Creem payment notification verification key. After configuring the Webhook address in the Creem dashboard [configure webhook address](https://www.creem.io/dashboard/developers/webhooks), go to the Webhook address management page and copy the .
+-   The correspondence between product\_id in the pricing table and the product IDs created in the Creem dashboard
+
+For example, if the pricing table set in the ShipAny project has three payment plans with corresponding product\_ids of , , and , you need to [create corresponding products](https://www.creem.io/dashboard/products) for these three plans in the Creem dashboard, copy each product’s Product ID, and fill in the correspondence with the product\_ids in the pricing table into .
+
+## Pricing Table Payment[](#pricing-table-payment)
+
+ShipAny template has a built-in pricing table and corresponding payment logic. You can quickly implement payment functionality by making simple modifications according to your needs.
+
+### Configure Pricing Table Content[](#configure-pricing-table-content)
+
+The built-in pricing table configuration file in ShipAny template is located in: directory, supports multiple languages, and includes and two pricing table configuration files by default.
+
+For example, the default configuration for the English pricing table is:
+
+The default pricing table preview is:
+
+![price-table](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpricing-table-2.fd967c09.png&w=3840&q=75)
+
+You can modify the content in the pricing table configuration file according to your needs.
+
+### Modify Pricing Table Component[](#modify-pricing-table-component)
+
+The default pricing table component is located at:
+
+You can modify the display form of the pricing table according to your needs.
+
+### Modify Pricing Table Order Logic[](#modify-pricing-table-order-logic)
+
+The default pricing table order logic is located at:
+
+You can modify the order logic of the pricing table according to your needs.
+
+### Modify Payment Callback Logic[](#modify-payment-callback-logic)
+
+In the pricing table order logic, the default configured payment callback address is:
+
+After user payment, the browser will jump to this address and include parameters with payment information.
+
+The default payment callback processing logic is located at:
+
+You can modify the logic for processing payment callbacks according to your needs, such as updating order status, sending email notifications to users, giving credits to users, etc.
+
+> Payment callback is synchronous logic, which depends on the browser jumping to the callback address to process the payment result. This method is not very reliable, and situations such as users closing the browser during the jump may occur, causing the payment result to not be processed normally. A more reliable method is through Webhook, configuring asynchronous notification of payment results.
+
+### Modify Payment Notification Logic[](#modify-payment-notification-logic)
+
+1.  You need to first configure the Webhook address in the Creem dashboard [configure webhook address](https://www.creem.io/dashboard/developers/webhooks)
+
+For example, configure the Webhook address as:
+
+After user payment, Creem will push payment information to this address.
+
+2.  Process Payment Notifications
+
+The default payment notification logic is located at:
+
+You can modify the logic for processing payment notifications according to your needs, such as updating order status, sending email notifications to users, giving credits to users, etc.
+
+## Local Testing[](#local-testing)
+
+1.  Enable Test Mode
+
+In the Creem dashboard, enter the store and click in the upper right corner to enable test mode.
+
+2.  Generate Test Keys
+
+In test mode, enter the developer center and set up [test API keys](https://www.creem.io/dashboard/developers).
+
+3.  Test Payment Notifications
+
+Register an [ngrok](https://ngrok.com/) account and install the command line tool as instructed.
+
+Start the ngrok service, listen to the local port, and generate a temporary domain.
+
+In the Creem dashboard test mode, configure the Webhook address as the domain generated by ngrok
+
+Fill in the payment notification address in the Endpoint, such as .
+
+![](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcreem-notify.41c0ef34.png&w=3840&q=75)
+
+After adding the Webhook address, in the Webhook management page, copy the ,
+
+![](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcreem-secret.2fa68653.png&w=3840&q=75)
+
+Fill it into the file together with the payment key.
+
+4.  Test Payment
+
+Start the project locally, visit the page, click the order button, and after successful ordering, jump to the payment page.
+
+Use [Stripe test cards](https://docs.stripe.com/testing#cards) to pay. After successful payment, the browser jumps to the payment callback address, and the monitored address receives payment notifications.
+
+## References[](#references)
+
+-   [Creem Official Documentation](https://docs.creem.io/)
+-   [Creem SDK](https://docs.creem.io/sdk/typescript-sdk)
+-   [Creem Webhook Configuration](https://docs.creem.io/learn/webhooks/introduction)
+
+[Stripe](https://docs.shipany.ai/en/features/payment/stripe "Stripe")[Feedback](https://docs.shipany.ai/en/features/feedback "Feedback")

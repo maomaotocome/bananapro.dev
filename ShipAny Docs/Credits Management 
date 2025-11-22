@@ -1,0 +1,39 @@
+# ShipAny Doc
+
+## Credits Management
+
+ShipAny has a built-in credits management system that helps developers implement features like user top-up to obtain credits and deduct credits for using services.
+
+It also provides users with a credits management page where they can view their credit balance and consumption records.
+
+![credits](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcredits.79002828.png&w=3840&q=75)
+
+## Configure Credits Management System[](#configure-credits-management-system)
+
+1.  Create Data Table
+
+Please ensure you have [configured the database](https://docs.shipany.ai/en/features/database). Copy the following SQL statement to create the credits table.
+
+2.  Grant Credits to New Users
+
+You can modify the following logic as needed to grant credits to new users:
+
+![newuser-credits](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnewuser-credits.b13e7e79.png&w=3840&q=75)
+
+3.  Credit Top-up
+
+Modify the pricing table configuration by adding fields to implement credit purchases with expiration dates.
+
+![credits-pricing](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcredits-pricing.199151b6.png&w=3840&q=75)
+
+4.  Deduct Credits for Consumption
+
+You can implement your own credit deduction logic as needed. For example, deduct 2 credits when a user generates an image, or 3 credits when generating a video.
+
+Before deducting credits, check the user’s credit balance. If the balance is insufficient, prompt the user to top up.
+
+![credits-cost](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcredits-cost.24ef9872.png&w=3840&q=75)
+
+Last updated on January 25, 2025
+
+[API Keys](https://docs.shipany.ai/en/user-console/api-keys "API Keys")[Admin Config](https://docs.shipany.ai/en/admin-system/admin "Admin Config")

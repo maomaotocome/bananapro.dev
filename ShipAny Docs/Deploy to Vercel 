@@ -1,0 +1,37 @@
+# ShipAny Doc
+
+## Deploy to Vercel
+
+## Deployment Process[](#deployment-process)
+
+1.  First, develop your project locally and commit the code to a private Github repository.
+    
+2.  Create a new project in the Vercel console, import the code repository, and deploy with one click
+
+![vercel-new-project](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvercel-new-project.82a1d19e.png&w=3840&q=75)
+
+3.  Once the build is complete, you can see your project in the Vercel console
+
+![vercel-console](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvercel-console.08852118.png&w=3840&q=75)
+
+4.  Open the domain to access your project
+
+> You can also [add a custom domain](https://vercel.com/docs/projects/domains/add-a-domain) in the Vercel console
+
+![vercel-preview](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvercel-preview.8a626c19.png&w=3840&q=75)
+
+5.  Modify environment variables
+
+> First, edit the content of locally, fill in the production environment configuration, then copy and paste it into Vercel’s environment variables.
+
+The next time you push code, it will automatically redeploy with the new environment variables
+
+![vercel-env](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvercel-env.3465f119.png&w=3840&q=75)
+
+## References[](#references)
+
+-   [Deploy to Vercel](https://vercel.com/docs/deployments/deployment-methods)
+
+Last updated on June 11, 2025
+
+[Footer](https://docs.shipany.ai/en/components/footer "Footer")[Deploy to Cloudflare](https://docs.shipany.ai/en/deploy/deploy-to-cloudflare "Deploy to Cloudflare")

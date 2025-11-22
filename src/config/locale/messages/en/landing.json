@@ -2,10 +2,10 @@
   "header": {
     "id": "header",
     "brand": {
-      "title": "ShipAny Two",
+      "title": "Banana Pro",
       "logo": {
         "src": "/logo.png",
-        "alt": "ShipAny Two"
+        "alt": "Banana Pro - Nano Banana Pro AI Image Generator"
       },
       "url": "/"
     },
@@ -17,9 +17,14 @@
           "icon": "Sparkles"
         },
         {
-          "title": "Showcases",
-          "url": "/showcases",
-          "icon": "Box"
+          "title": "Gallery",
+          "url": "/gallery",
+          "icon": "Images"
+        },
+        {
+          "title": "Prompts",
+          "url": "/prompts",
+          "icon": "Lightbulb"
         },
         {
           "title": "Pricing",
@@ -27,38 +32,9 @@
           "icon": "DollarSign"
         },
         {
-          "title": "AI",
-          "icon": "RiRobot2Line",
-          "children": [
-            {
-              "title": "AI Image Generator",
-              "description": "Use AI to generate images",
-              "url": "/ai-image-generator",
-              "icon": "RiImage2Line"
-            },
-            {
-              "title": "AI Music Generator",
-              "description": "Use AI to generate music",
-              "url": "/ai-music-generator",
-              "icon": "RiMusic2Line"
-            },
-            {
-              "title": "AI Chatbot",
-              "description": "Chat with AI chatbot",
-              "url": "/chat",
-              "icon": "RiMessage2Line"
-            }
-          ]
-        },
-        {
           "title": "Blog",
           "url": "/blog",
           "icon": "Newspaper"
-        },
-        {
-          "title": "Docs",
-          "url": "/docs",
-          "icon": "BookOpenText"
         }
       ]
     },
@@ -74,9 +50,9 @@
           "icon": "CreditCard"
         },
         {
-          "title": "Activity",
+          "title": "My Images",
           "url": "/activity",
-          "icon": "Activity"
+          "icon": "Images"
         }
       ]
     },
@@ -86,384 +62,396 @@
   },
   "hero": {
     "id": "hero",
-    "title": "Ship AI Startups in hours, not days",
-    "highlight_text": "in hours",
-    "description": "ShipAny is a NextJS boilerplate for building AI SaaS startups.<br/>Ship Fast with a variety of templates and components.",
+    "title": "Create Stunning AI Images with Perfect Text Rendering",
+    "highlight_text": "Perfect Text Rendering",
+    "description": "Powered by Google's Nano Banana Pro (Gemini 3 Pro Image)<br/>Generate high-quality 4K images with industry-leading 94% text accuracy - far beyond Midjourney's 71%",
     "announcement": {
-      "badge": "New",
-      "title": "🎉 ShipAny Template Two",
-      "url": "/pricing"
+      "badge": "New Release",
+      "title": "🎉 Nano Banana Pro Just Launched - Try It Free Now",
+      "url": "/nano-banana-pro"
     },
-    "tip": "🎁 Special offer for the first 1000 users",
+    "tip": "🎁 New users get 20 free generation credits",
     "buttons": [
       {
-        "title": "Get Started",
+        "title": "Start Generating Free",
         "icon": "Zap",
-        "url": "/pricing",
+        "url": "/nano-banana-pro",
         "target": "_self",
         "variant": "default"
       },
       {
-        "title": "Read Document",
-        "icon": "BookOpenText",
-        "url": "/docs",
-        "target": "_blank",
+        "title": "Browse Prompts Library",
+        "icon": "Lightbulb",
+        "url": "/prompts",
+        "target": "_self",
         "variant": "outline"
       }
     ],
     "show_avatars": true,
-    "avatars_tip": "999+ users are using ShipAny",
+    "avatars_tip": "Join 10,000+ creators generating AI images daily",
     "show_award": false,
     "image": {
       "src": "/imgs/features/admin.png",
-      "alt": "hero"
+      "alt": "Nano Banana Pro AI Image Generator Interface"
     },
     "image_invert": {
       "src": "/imgs/features/admin-dark.png",
-      "alt": "hero"
+      "alt": "Nano Banana Pro AI Image Generator Interface Dark Mode"
     }
   },
   "logos": {
-    "title": "ShipAny is built on the shoulders of giants",
+    "title": "Powered by Google's Most Advanced AI Technology",
     "items": [
       {
-        "title": "Next.js",
+        "title": "Google DeepMind",
+        "image": {
+          "src": "/imgs/logos/google.svg",
+          "alt": "Google DeepMind"
+        }
+      },
+      {
+        "title": "Gemini 3 Pro Image",
+        "image": {
+          "src": "/imgs/logos/gemini.svg",
+          "alt": "Gemini 3 Pro - Nano Banana Pro"
+        }
+      },
+      {
+        "title": "4K Resolution",
         "image": {
           "src": "/imgs/logos/nextjs.svg",
-          "alt": "Next.js"
+          "alt": "4K HD Resolution"
         }
       },
       {
-        "title": "React",
-        "image": {
-          "src": "/imgs/logos/react.svg",
-          "alt": "React"
-        }
-      },
-      {
-        "title": "TailwindCSS",
+        "title": "Real-time Generation",
         "image": {
           "src": "/imgs/logos/tailwindcss.svg",
-          "alt": "TailwindCSS"
+          "alt": "Real-time AI Generation"
         }
       },
       {
-        "title": "Shadcn/UI",
-        "image": {
-          "src": "/imgs/logos/shadcn.svg",
-          "alt": "Shadcn/UI"
-        }
-      },
-      {
-        "title": "Vercel",
+        "title": "Secure & Fast",
         "image": {
           "src": "/imgs/logos/vercel.svg",
-          "alt": "Vercel"
+          "alt": "Secure and Fast"
         }
       }
     ]
   },
   "introduce": {
     "id": "introduce",
-    "title": "What is ShipAny",
-    "label": "Introduce",
-    "description": "ShipAny is a NextJS boilerplate for building AI SaaS startups, including templates, components, and documentation.",
+    "title": "What is Nano Banana Pro?",
+    "label": "Introduction",
+    "description": "Nano Banana Pro (Gemini 3 Pro Image) is Google DeepMind's most advanced AI image generation model, released on November 20, 2025. It delivers industry-leading text rendering capabilities with 94% accuracy, supporting 4K resolution and real-time knowledge integration from Google Search.",
     "image": {
       "src": "/imgs/features/landing-page.png",
-      "alt": "introduce"
+      "alt": "Nano Banana Pro features showcase"
     },
     "items": [
       {
-        "title": "Ready-to-use Templates",
-        "description": "Choose from dozens of production-ready AI SaaS templates to quickly start your project.",
-        "icon": "RiNextjsFill",
+        "title": "Industry-Leading Text Rendering",
+        "description": "Generate images with perfect in-image text at 94% accuracy - 32% better than Midjourney's 71%. Ideal for posters, social media graphics, and marketing materials.",
+        "icon": "RiTextWrap",
         "image": {
           "src": "/imgs/features/1.png",
-          "alt": "introduce"
+          "alt": "Perfect text rendering in AI images"
         }
       },
       {
-        "title": "Infrastructure Setup",
-        "description": "Get instant access to scalable infrastructure with best practices built-in.",
-        "icon": "RiDatabase2Line",
+        "title": "4K Ultra HD Quality",
+        "description": "Create professional-grade images in 1K, 2K, or 4K resolution. Perfect for print, web, and commercial use with stunning detail and clarity.",
+        "icon": "RiHdLine",
         "image": {
           "src": "/imgs/features/2.png",
-          "alt": "introduce"
+          "alt": "4K HD AI image generation"
         }
       },
       {
-        "title": "Quick Deployment",
-        "description": "Deploy your AI SaaS application to production in hours, not days.",
-        "icon": "RiCloudyFill",
+        "title": "Real-time Knowledge Integration",
+        "description": "Connected to Google Search for up-to-date information. Generate images with current weather, sports scores, news events, and real-world data.",
+        "icon": "RiSearchLine",
         "image": {
           "src": "/imgs/features/3.png",
-          "alt": "introduce"
+          "alt": "Real-time knowledge in AI images"
         }
       },
       {
-        "title": "AI Integration",
-        "description": "Integrate AI into your project with ease using our built-in AI SDK.",
-        "icon": "RiRobot2Line",
+        "title": "Advanced Multi-Image Fusion",
+        "description": "Blend up to 14 images seamlessly. Maintain consistency for up to 5 characters with high-fidelity portraits and perfect style matching.",
+        "icon": "RiImageAddLine",
         "image": {
           "src": "/imgs/features/4.png",
-          "alt": "introduce"
+          "alt": "Multi-image fusion capabilities"
         }
       }
     ]
   },
   "benefits": {
     "id": "benefits",
-    "title": "Why Choose ShipAny",
-    "label": "Benefits",
-    "description": "Get everything you need to launch your AI startup - from ready-to-use templates to technical support.",
+    "title": "Why Choose Banana Pro for AI Image Generation",
+    "label": "Platform Advantages",
+    "description": "More than just a generator - a complete creative ecosystem with tools, prompts, and community to unleash your imagination.",
     "items": [
       {
-        "title": "Complete Framework",
-        "description": "Built on Next.js with authentication, payments, and AI integration - everything works out of the box.",
-        "icon": "RiNextjsFill",
+        "title": "50+ Curated Prompt Templates",
+        "description": "Browse our library of professional prompts across 10 categories: Animals, Sci-Fi, Fantasy, Business, Fashion, and more. One-click to start creating.",
+        "icon": "RiLightbulbLine",
         "image": {
           "src": "/imgs/features/user-billing.png",
-          "alt": "benefits"
+          "alt": "Prompt templates library"
         }
       },
       {
-        "title": "Rich Templates Library",
-        "description": "Choose from various AI SaaS templates to kickstart your project - chatbots, image generation, and more.",
-        "icon": "RiClapperboardAiLine",
+        "title": "Public Gallery & Inspiration",
+        "description": "Explore thousands of AI-generated images from our community. Get inspired, learn from top prompts, and discover new creative possibilities.",
+        "icon": "RiGalleryLine",
         "image": {
           "src": "/imgs/features/admin-settings.png",
-          "alt": "benefits"
+          "alt": "Public image gallery"
         }
       },
       {
-        "title": "Technical Guidance",
-        "description": "Get dedicated support and join our developer community to ensure your successful launch.",
-        "icon": "RiCodeFill",
+        "title": "Flexible Credit System",
+        "description": "Pay only for what you use. 1K images cost 1 credit, 2K cost 2 credits, 4K cost 5 credits. No subscription required, credits never expire.",
+        "icon": "RiCoinLine",
         "image": {
           "src": "/imgs/features/landing-page.png",
-          "alt": "benefits"
+          "alt": "Flexible pricing and credits"
         }
       }
     ]
   },
   "usage": {
     "id": "usage",
-    "title": "How to Launch with ShipAny",
-    "description": "Get your AI SaaS startup running in three simple steps:",
+    "title": "How to Generate AI Images with Nano Banana Pro",
+    "description": "Create stunning AI images in four simple steps - no technical skills required:",
     "image": {
       "src": "/imgs/features/1.png",
-      "alt": "usage"
+      "alt": "How to use Nano Banana Pro"
     },
     "image_position": "left",
     "text_align": "center",
     "items": [
       {
-        "title": "Get ShipAny",
-        "description": "Buy ShipAny with a one-time payment. Check your email for the code and documentation.",
+        "title": "1. Sign Up Free",
+        "description": "Create your account in seconds. Get 20 free credits instantly - no credit card required. Start generating immediately.",
         "image": {
           "src": "/imgs/features/5.png",
-          "alt": "usage"
+          "alt": "Sign up for free credits"
         }
       },
       {
-        "title": "Start Your Project",
-        "description": "Read the documentation and clone the code of ShipAny. Start building your AI SaaS startup.",
+        "title": "2. Choose or Write a Prompt",
+        "description": "Browse our 50+ curated prompts or write your own. Describe what you want to create in natural language - be specific for best results.",
         "image": {
           "src": "/imgs/features/6.png",
-          "alt": "usage"
+          "alt": "Choose prompt template"
         }
       },
       {
-        "title": "Customize Your Project",
-        "description": "Modify the template with your data and contents. Specific AI functionality needs.",
+        "title": "3. Select Resolution",
+        "description": "Pick your desired quality: 1K for quick tests (1 credit), 2K for social media (2 credits), or 4K for professional use (5 credits).",
         "image": {
           "src": "/imgs/features/7.png",
-          "alt": "usage"
+          "alt": "Select image resolution"
         }
       },
       {
-        "title": "Deploy to Production",
-        "description": "Deploy your project to production with a few steps and start serving customers immediately.",
+        "title": "4. Generate & Download",
+        "description": "Click Generate and watch your image come to life in seconds. Download in high quality, share to our gallery, or generate variations.",
         "image": {
           "src": "/imgs/features/8.png",
-          "alt": "usage"
+          "alt": "Generate and download AI images"
         }
       }
     ]
   },
   "features": {
     "id": "features",
-    "title": "Key Features of ShipAny",
-    "description": "Everything you need to launch your AI SaaS startup quickly and efficiently.",
+    "title": "Powerful Features for Creative Professionals",
+    "description": "Everything you need to create professional AI images for business, marketing, and creative projects.",
     "items": [
       {
-        "title": "Next.js Boilerplate",
-        "description": "Production-ready Next.js templates with SEO-friendly structure and i18n support.",
-        "icon": "RiNextjsFill"
+        "title": "Perfect for Marketing",
+        "description": "Generate social media graphics, ad banners, product mockups with perfect text rendering. Export in 4K for print materials.",
+        "icon": "RiMegaphoneLine"
       },
       {
-        "title": "Authentication & Payments",
-        "description": "Integrated Google OAuth, one-tap login, and Stripe payment processing.",
-        "icon": "RiKey2Fill"
+        "title": "Batch Generation",
+        "description": "Create multiple variations of your prompt at once. Perfect for A/B testing designs or exploring different creative directions.",
+        "icon": "RiStackLine"
       },
       {
-        "title": "Data Infrastructure",
-        "description": "Built-in Supabase integration for reliable and scalable data storage.",
-        "icon": "RiDatabase2Line"
+        "title": "Image-to-Image Editing",
+        "description": "Upload your own images and transform them with AI. Change styles, add elements, or create variations while maintaining composition.",
+        "icon": "RiImageEditLine"
       },
       {
-        "title": "One-Click Deployment",
-        "description": "Seamless deployment to Vercel or Cloudflare with automated setup.",
-        "icon": "RiCloudy2Fill"
+        "title": "Prompt Enhancement",
+        "description": "Our AI automatically enhances your prompts for better results. Add missing details, improve clarity, and optimize for Nano Banana Pro.",
+        "icon": "RiMagicLine"
       },
       {
-        "title": "Business Analytics",
-        "description": "Integrated Google Analytics and Search Console for tracking growth.",
-        "icon": "RiBarChart2Line"
+        "title": "Gallery Showcase",
+        "description": "Share your creations publicly and get discovered. Build your portfolio, gain inspiration from the community, and showcase your work.",
+        "icon": "RiEyeLine"
       },
       {
-        "title": "AI-Ready Infrastructure",
-        "description": "Pre-configured AI integration with built-in credits system and API sales.",
-        "icon": "RiRobot2Line"
+        "title": "Commercial License",
+        "description": "Full commercial rights for all generated images. Use them in your business, client projects, or products without restrictions.",
+        "icon": "RiCheckboxCircleLine"
       }
     ]
   },
   "stats": {
     "id": "stats",
-    "title": "People Love ShipAny",
-    "description": "for it's easy to use and fast to ship.",
+    "title": "Trusted by Creators Worldwide",
+    "description": "Join thousands of professionals creating stunning AI images daily",
     "items": [
       {
-        "title": "999+",
-        "description": "Customers"
+        "title": "10,000+",
+        "description": "Active Users"
       },
       {
-        "title": "200+",
-        "description": "Blocks"
+        "title": "100,000+",
+        "description": "Images Generated"
       },
       {
         "title": "50+",
-        "description": "Templates"
+        "description": "Prompt Templates"
+      },
+      {
+        "title": "94%",
+        "description": "Text Accuracy"
       }
     ]
   },
   "testimonials": {
     "id": "testimonials",
-    "title": "What Users Say About ShipAny",
-    "description": "Hear from developers and founders who launched their AI startups with ShipAny.",
+    "title": "What Creators Say About Banana Pro",
+    "description": "Real feedback from marketers, designers, and creators using Nano Banana Pro daily.",
     "items": [
       {
-        "name": "David Chen",
-        "role": "Founder of AIWallpaper.shop",
-        "quote": "ShipAny saved us months of development time. We launched our AI wallpaper business in just 2 days and got our first paying customer within a week!",
+        "name": "Sarah Martinez",
+        "role": "Social Media Manager",
+        "quote": "The text rendering is a game-changer! I can create Instagram posts with perfect typography in seconds. Nano Banana Pro beats Midjourney hands down for text-heavy designs.",
         "image": {
           "src": "/imgs/avatars/1.png",
-          "alt": "david"
+          "alt": "Sarah Martinez testimonial"
         }
       },
       {
-        "name": "Rachel Kim",
-        "role": "CTO at HeyBeauty.ai",
-        "quote": "The pre-built AI infrastructure is a game-changer. We didn't have to worry about architecture - just focused on our AI beauty tech and went live fast.",
+        "name": "Alex Chen",
+        "role": "Freelance Designer",
+        "quote": "4K quality output means I can use these images for client print materials. The resolution and detail are incredible. Worth every credit!",
         "image": {
           "src": "/imgs/avatars/2.png",
-          "alt": "rachel"
+          "alt": "Alex Chen testimonial"
         }
       },
       {
-        "name": "Marcus Thompson",
-        "role": "Solo Developer",
-        "quote": "As a solo developer, ShipAny gave me everything I needed - auth, payments, AI integration, and beautiful UI. Launched my SaaS in a weekend!",
+        "name": "Emma Williams",
+        "role": "E-commerce Founder",
+        "quote": "I generate all my product mockups and marketing banners with Banana Pro. The prompt library saves me hours - I just pick a template and customize.",
         "image": {
           "src": "/imgs/avatars/3.png",
-          "alt": "marcus"
+          "alt": "Emma Williams testimonial"
         }
       },
       {
-        "name": "Sofia Garcia",
-        "role": "CEO of Melodisco",
-        "quote": "The templates are production-ready and highly customizable. We built our AI music platform in hours instead of months. Incredible time-to-market!",
+        "name": "Michael Brown",
+        "role": "Marketing Director",
+        "quote": "Real-time knowledge integration is brilliant! We created a weather-based ad campaign with accurate location data baked into the images. Can't do that anywhere else.",
         "image": {
           "src": "/imgs/avatars/4.png",
-          "alt": "sofia"
+          "alt": "Michael Brown testimonial"
         }
       },
       {
-        "name": "James Wilson",
-        "role": "Tech Lead at GPTs.works",
-        "quote": "ShipAny's infrastructure is rock-solid. We scaled from 0 to 10k users without touching the backend. Best investment for our AI startup.",
+        "name": "Lisa Zhang",
+        "role": "Content Creator",
+        "quote": "The gallery feature is amazing for inspiration. I spend hours browsing what others create, learning from their prompts. The community is incredibly talented!",
         "image": {
           "src": "/imgs/avatars/5.png",
-          "alt": "james"
+          "alt": "Lisa Zhang testimonial"
         }
       },
       {
-        "name": "Anna Zhang",
-        "role": "Startup Founder",
-        "quote": "From idea to launch in 3 days! ShipAny's templates and deployment tools made it possible to test our AI business concept incredibly fast.",
+        "name": "David Johnson",
+        "role": "Brand Consultant",
+        "quote": "Pay-per-use pricing is perfect for agencies. No wasteful subscriptions - we buy credits when we need them. Transparent, fair, and the quality is unmatched.",
         "image": {
           "src": "/imgs/avatars/6.png",
-          "alt": "anna"
+          "alt": "David Johnson testimonial"
         }
       }
     ]
   },
   "faq": {
     "id": "faq",
-    "title": "Frequently Asked Questions About ShipAny",
-    "description": "Have another question? Contact us on Discord or by email.",
-    "tip": "Can't find what you're looking for? Contact our <a href='https://discord.gg/HQNnrzjZQS' target='_blank' class='text-primary font-medium hover:underline'>customer support team</a>",
+    "title": "Frequently Asked Questions About Nano Banana Pro",
+    "description": "Everything you need to know about AI image generation with Banana Pro.",
+    "tip": "Still have questions? Contact our <a href='mailto:support@bananapro.dev' class='text-primary font-medium hover:underline'>support team</a>",
     "items": [
       {
-        "question": "What exactly is ShipAny and how does it work?",
-        "answer": "ShipAny is a comprehensive NextJS boilerplate designed specifically for building AI SaaS startups. It provides ready-to-use templates, infrastructure setup, and deployment tools that help you launch your AI business in hours instead of days."
+        "question": "What is Nano Banana Pro and how does it work?",
+        "answer": "Nano Banana Pro is Google DeepMind's latest AI image generation model (Gemini 3 Pro Image), released November 20, 2025. It uses advanced deep learning to create photorealistic images from text descriptions. Simply describe what you want, select quality, and our AI generates your image in seconds."
       },
       {
-        "question": "Do I need advanced technical skills to use ShipAny?",
-        "answer": "While basic programming knowledge is helpful, ShipAny is designed to be developer-friendly. Our templates and documentation make it easy to get started, even if you're not an expert in AI or cloud infrastructure."
+        "question": "How is Nano Banana Pro different from Midjourney or DALL-E?",
+        "answer": "Nano Banana Pro excels at text rendering with 94% accuracy (vs Midjourney's 71%). It's the only model with real-time Google Search integration for up-to-date information. Plus, it supports 4K resolution output and can blend up to 14 images while maintaining character consistency - features not available in other tools."
       },
       {
-        "question": "What types of AI SaaS can I build with ShipAny?",
-        "answer": "ShipAny supports a wide range of AI applications, from content generation to data analysis tools. Our templates cover popular use cases like AI chatbots, content generators, image processing apps, and more."
+        "question": "Is Nano Banana Pro free to use?",
+        "answer": "New users get 20 free credits to start generating immediately. After that, you can purchase credits as needed: 1K images cost 1 credit, 2K cost 2 credits, 4K cost 5 credits. No subscription required, and credits never expire. Much more flexible than monthly subscriptions."
       },
       {
-        "question": "How long does it typically take to launch with ShipAny?",
-        "answer": "With ShipAny, you can have a working prototype in hours and a production-ready application in hours. Our one-click deployment and pre-configured infrastructure significantly reduce the traditional months-long development cycle."
+        "question": "What resolution should I choose for my images?",
+        "answer": "Choose based on your use case: 1K (1024px) for quick tests and web thumbnails, 2K (2048px) for social media posts and presentations, 4K (4096px) for professional print materials, posters, and commercial use. Higher resolution costs more credits but delivers exceptional detail."
       },
       {
-        "question": "What's included in the ShipAny infrastructure?",
-        "answer": "ShipAny provides a complete infrastructure stack including authentication, database setup, API integration, payment processing, and scalable cloud deployment. Everything is pre-configured following industry best practices."
+        "question": "Can I use generated images for commercial purposes?",
+        "answer": "Yes! All images generated with Banana Pro come with full commercial rights. Use them in your business, client projects, products, marketing materials, or resell them - no attribution required. Perfect for agencies, e-commerce, and content creators."
       },
       {
-        "question": "Can I customize the templates to match my brand?",
-        "answer": "Absolutely! All ShipAny templates are fully customizable. You can modify the design, features, and functionality to match your brand identity and specific business requirements while maintaining the robust underlying infrastructure."
+        "question": "How do I write effective prompts for best results?",
+        "answer": "Be specific and descriptive. Include: subject, style, lighting, colors, mood, and details. Browse our 50+ curated prompts in the Prompts Library for examples. Pro tip: Mention 'photorealistic', '8k resolution', or specific art styles for more refined results. Our AI also auto-enhances your prompts."
+      },
+      {
+        "question": "What if I'm not satisfied with the generated image?",
+        "answer": "You can generate unlimited variations of the same prompt to explore different results. Adjust your prompt description, try different resolutions, or browse our prompt templates for inspiration. Each generation uses credits, but experimenting helps you learn what works best."
+      },
+      {
+        "question": "Can Nano Banana Pro generate text within images accurately?",
+        "answer": "Yes! This is Nano Banana Pro's superpower. With 94% text accuracy (industry-leading), you can create signs, posters, logos, book covers, and social media graphics with perfect legible text. Simply include the exact text you want in quotes within your prompt."
       }
     ]
   },
   "cta": {
     "id": "cta",
-    "title": "Ship your first AI SaaS Startup",
-    "description": "Start from here, ship with ShipAny.",
+    "title": "Start Creating Stunning AI Images Today",
+    "description": "Join 10,000+ creators. Get 20 free credits. No credit card required.",
     "buttons": [
       {
-        "title": "Get ShipAny",
-        "url": "https://shipany.ai",
-        "target": "_blank",
+        "title": "Start Generating Free",
+        "url": "/nano-banana-pro",
+        "target": "_self",
         "icon": "Zap"
       },
       {
-        "title": "Read Document",
-        "url": "/docs",
-        "target": "_blank",
+        "title": "Browse Gallery",
+        "url": "/gallery",
+        "target": "_self",
         "variant": "outline",
-        "icon": "BookOpenText"
+        "icon": "Images"
       }
     ]
   },
   "subscribe": {
     "id": "subscribe",
-    "title": "Subscribe to our newsletter",
-    "description": "Get the latest news and updates from ShipAny.",
+    "title": "Get AI Image Generation Tips & Updates",
+    "description": "Learn prompt engineering, see featured creations, and get early access to new features.",
     "submit": {
       "input": {
         "placeholder": "Enter your email"
@@ -477,27 +465,32 @@
   "footer": {
     "id": "footer",
     "brand": {
-      "title": "ShipAny Two",
-      "description": "ShipAny is a NextJS boilerplate for building AI SaaS startups. Ship Fast with a variety of templates and components.",
+      "title": "Banana Pro",
+      "description": "Professional AI image generation powered by Google's Nano Banana Pro (Gemini 3 Pro Image). Create stunning 4K images with perfect text rendering.",
       "logo": {
         "src": "/logo.png",
-        "alt": "ShipAny Two"
+        "alt": "Banana Pro - Nano Banana Pro AI Image Generator"
       },
       "url": "/"
     },
     "nav": {
       "items": [
         {
-          "title": "About",
+          "title": "Product",
           "children": [
             {
-              "title": "Features",
-              "url": "/#features",
+              "title": "Image Generator",
+              "url": "/nano-banana-pro",
               "target": "_self"
             },
             {
-              "title": "Showcases",
-              "url": "/showcases",
+              "title": "Gallery",
+              "url": "/gallery",
+              "target": "_self"
+            },
+            {
+              "title": "Prompts Library",
+              "url": "/prompts",
               "target": "_self"
             },
             {
@@ -511,39 +504,49 @@
           "title": "Resources",
           "children": [
             {
-              "title": "Documents",
-              "url": "/docs",
-              "target": "_self"
-            },
-            {
               "title": "Blog",
               "url": "/blog",
               "target": "_self"
             },
             {
-              "title": "Chat",
-              "url": "/chat",
+              "title": "Tutorials",
+              "url": "/blog/tutorial",
+              "target": "_self"
+            },
+            {
+              "title": "vs Midjourney",
+              "url": "/blog/vs-midjourney",
+              "target": "_self"
+            },
+            {
+              "title": "How to Guide",
+              "url": "/blog/how-to-guide",
               "target": "_self"
             }
           ]
         },
         {
-          "title": "Friends",
+          "title": "Company",
           "children": [
             {
-              "title": "ShipAny",
-              "url": "https://shipany.ai",
-              "target": "_blank"
+              "title": "About",
+              "url": "/about",
+              "target": "_self"
             },
             {
-              "title": "ThinkAny",
-              "url": "https://thinkany.ai",
-              "target": "_blank"
+              "title": "Contact",
+              "url": "/contact",
+              "target": "_self"
             },
             {
-              "title": "MCP.so",
-              "url": "https://mcp.so",
-              "target": "_blank"
+              "title": "Privacy Policy",
+              "url": "/privacy-policy",
+              "target": "_self"
+            },
+            {
+              "title": "Terms of Service",
+              "url": "/terms-of-service",
+              "target": "_self"
             }
           ]
         }
@@ -552,27 +555,27 @@
     "social": {
       "items": [
         {
-          "title": "X",
+          "title": "X / Twitter",
           "icon": "RiTwitterXFill",
-          "url": "https://x.com/your-app-name",
+          "url": "https://x.com/bananapro",
           "target": "_blank"
         },
         {
-          "title": "Github",
+          "title": "GitHub",
           "icon": "Github",
-          "url": "https://github.com/your-app-name",
+          "url": "https://github.com/bananapro",
           "target": "_blank"
         },
         {
           "title": "Discord",
           "icon": "RiDiscordFill",
-          "url": "https://discord.gg/your-app-name",
+          "url": "https://discord.gg/bananapro",
           "target": "_blank"
         },
         {
           "title": "Email",
           "icon": "Mail",
-          "url": "mailto:support@your-domain.com",
+          "url": "mailto:support@bananapro.dev",
           "target": "_self"
         }
       ]

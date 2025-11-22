@@ -1,0 +1,21 @@
+# ShipAny Doc
+
+## Console
+
+## User Center[](#user-center)
+
+After logging in, users can access the User Center by clicking the avatar dropdown menu. Here they can view their orders, edit personal information, and more.
+
+You can add more features to the user console based on your needs.
+
+![user-orders](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fuser-orders.4fe9552d.png&w=3840&q=75)
+
+## Console Layout[](#console-layout)
+
+ShipAny includes a built-in console layout, located in the file.
+
+To implement a user center layout, simply import the console layout component and pass a prop.
+
+Last updated on January 13, 2025
+
+[Emails](https://docs.shipany.ai/en/features/emails "Emails")[New Table](https://docs.shipany.ai/en/user-console/new-table "New Table")

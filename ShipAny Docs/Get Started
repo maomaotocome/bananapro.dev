@@ -1,0 +1,202 @@
+# Quick Start
+
+> Thank you for choosing ShipAny, a NextJS development framework for rapidly building AI SaaS projects.
+
+## Get ShipAny Code[](#get-shipany-code)
+
+1.  Place an order on the ShipAny official website
+
+[https://shipany.ai/pricing](https://shipany.ai/pricing)
+
+2.  After payment, go to the order center
+
+[https://shipany.ai/my-orders](https://shipany.ai/my-orders)
+
+Select your order to activate it.
+
+3.  Bind your Github Username to activate
+
+![activate](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Factivate.0379e322.png&w=3840&q=75)
+
+4.  After successful activation, you will receive an invitation in your Github notification center. Click the invitation link to join the ShipAny code repository.
+
+## Local Development[](#local-development)
+
+### Clone the Project Code[](#clone-the-project-code)
+
+1.  Go to the ShipAny code repository (If you haven’t joined the repository, you will see a 404 page)
+
+[https://github.com/shipanyai/shipany-template-one](https://github.com/shipanyai/shipany-template-one)
+
+2.  Choose a git clone method, or directly download the source code to your local computer
+
+![ssh-clone-project](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fssh-clone-project.49cbcc7a.png&w=3840&q=75)
+
+Clone the code:
+
+### Install the Project[](#install-the-project)
+
+1.  Enter the project root directory
+2.  Install project dependencies
+
+### Development & Debugging[](#development--debugging)
+
+1.  Copy the environment variable configuration file
+2.  Start the development server
+
+![pnpm-dev](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpnpm-dev2.9b93dbea.png&w=3840&q=75)
+
+3.  Local Preview
+
+Open [http://localhost:3000](http://localhost:3000/) in your browser to preview your project
+
+![preview](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fpreview2.772f664d.png&w=3840&q=75)
+
+## Customization[](#customization)
+
+### Change Website Colors[](#change-website-colors)
+
+1.  Choose a shadcn theme editor
+-   [tweakcn](https://tweakcn.com/editor/theme)
+-   [shadcn themes](https://ui.shadcn.com/themes)
+2.  Create a custom theme color scheme for your project:
+
+![theme-generator](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftheme-generator2.670d0998.png&w=3840&q=75)
+
+> ShipAny uses tailwindcss4. Please use the oklch color format and copy the theme styles.
+
+3.  Paste the theme styles into the project file:
+
+![theme-css](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftheme2.a90f923f.png&w=3840&q=75)
+
+4.  Revisit the project preview page to see your customized theme
+
+![theme-preview](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftheme-preview2.9cd10268.png&w=3840&q=75)
+
+### Edit Landing Page Content[](#edit-landing-page-content)
+
+1.  Open the landing page content file:
+    
+2.  Use AI to help generate new landing page content
+
+Prompt example:
+
+3.  Replace the default content with the AI-generated content
+
+![update-landing](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fupdate-landing2.4a31b398.png&w=3840&q=75)
+
+4.  Preview the new landing page
+
+![new-landing](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnew-landing2.ca5d02dc.png&w=3840&q=75)
+
+5.  Update other landing page content files
+
+Update all files under as needed.
+
+### Edit Website Localization Text[](#edit-website-localization-text)
+
+1.  Open the website localization file:
+    
+2.  Use AI to generate new content
+
+Prompt example:
+
+3.  Update all file contents
+
+Update all files under according to your website information.
+
+### Edit Website Policies[](#edit-website-policies)
+
+Before launching your website, please update the website policies according to the services you provide.
+
+The policy files are located in the directory.
+
+1.  Update Privacy Policy
+
+Use AI to generate a new privacy policy.
+
+Prompt example:
+
+Replace the content in with the new privacy policy.
+
+2.  Update Terms of Service
+
+Use AI to generate new terms of service.
+
+Prompt example:
+
+Replace the content in with the new terms of service.
+
+### Change Website Logo and Icon[](#change-website-logo-and-icon)
+
+Generate Logo and Icon images for your website, and replace and respectively.
+
+Recommended logo generation sites:
+
+-   Design
+-   [LogoFast](https://shipfa.st/tools/logo-fast)
+-   [logosc](https://www.logosc.cn/)
+
+### Edit Sitemap[](#edit-sitemap)
+
+The sitemap file is located at: , with the default content as follows:
+
+Please update this file according to your website’s online domain and the page paths you want to expose to search engines.
+
+### Edit Configuration[](#edit-configuration)
+
+The development environment config file is , and the production environment config file is .
+
+Please configure these two files according to your project. Reference:
+
+-   [Database Config](https://docs.shipany.ai/features/database)
+-   [Authentication](https://docs.shipany.ai/features/oauth)
+-   [Analytics](https://docs.shipany.ai/features/analytics)
+-   [Payments](https://docs.shipany.ai/features/payments)
+-   [File Storage](https://docs.shipany.ai/features/storage)
+
+## Project Checklist[](#project-checklist)
+
+Before submitting your project code, please check if the following items have been updated according to your actual situation.
+
+-   Change website colors.
+-   Edit landing page content.
+-   Edit localization text.
+-   Edit website policies.
+-   Change website Logo and Icon. ,
+-   Edit sitemap.
+-   Edit configuration. ,
+
+## Submit Code[](#submit-code)
+
+1.  Create a Github repository
+
+> Be sure to choose a private repository. Do not publish ShipAny’s code publicly to prevent piracy.
+
+![create-project](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcreate-project.d6d5c257.png&w=3840&q=75)
+
+2.  Submit your modified project code to your Github repository
+
+## Deploy Online[](#deploy-online)
+
+You can refer to the following steps to quickly deploy your project online using [Vercel](https://vercel.com/).
+
+Other deployment methods:
+
+-   [Deploy to Cloudflare](https://docs.shipany.ai/deploy/deploy-to-cloudflare)
+-   [Deploy with Dokploy](https://docs.shipany.ai/deploy/deploy-with-dokploy)
+1.  Create a new project in the Vercel console, import your code repository, and deploy with one click
+
+![vercel-new-project](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvercel-new-project.82a1d19e.png&w=3840&q=75)
+
+2.  After the build is complete, you can see your project in the Vercel console
+
+![vercel-console](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvercel-console.08852118.png&w=3840&q=75)
+
+3.  Open the domain to access your project
+
+![vercel-preview](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvercel-preview.8a626c19.png&w=3840&q=75)
+
+Last updated on July 3, 2025
+
+[Prerequisites](https://docs.shipany.ai/en/guide/good-to-know "Prerequisites")

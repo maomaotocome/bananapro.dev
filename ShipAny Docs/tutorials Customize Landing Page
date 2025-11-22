@@ -1,0 +1,47 @@
+# ShipAny Doc
+
+## Customize Landing Page
+
+The Landing Page is one of ShipAny’s distinctive features. You can customize its style and content through simple configurations.
+
+## Modifying Landing Page Content[](#modifying-landing-page-content)
+
+ShipAny comes with a built-in Landing Page where all content is defined through JSON files.
+
+Multi-language support is enabled by default. The English Landing Page file is located in .
+
+The Chinese Landing Page file is located in .
+
+You can add Landing Page files for other languages in the directory.
+
+The Landing Page file includes the following sections, which you can modify according to your needs:
+
+### Using AI Editor to Generate New Landing Page Content[](#using-ai-editor-to-generate-new-landing-page-content)
+
+You can use the AI editor Cursor to input your new website theme and generate new Landing Page content through AI dialogue by specifying reference materials.
+
+> Reference Prompt:
+
+![update-landing](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fupdate-landing.7df8df29.png&w=3840&q=75)
+
+### Using AI Chat Products to Generate New Landing Page Content[](#using-ai-chat-products-to-generate-new-landing-page-content)
+
+You can copy the default Landing Page content and use AI chat products like [ThinkAny](https://thinkany.ai/) / v0 / Claude / ChatGPT / Kimi etc., to generate new Landing Page content.
+
+> Reference Prompt:
+
+![claude-landing](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fclaude-landing.33364e2a.png&w=3840&q=75)
+
+## Modifying Landing Page Structure[](#modifying-landing-page-structure)
+
+The default Landing Page layout file is located in .
+
+The homepage content structure is located in .
+
+You can modify these according to your new website’s requirements. For example, you can remove certain components or add new ones.
+
+For the parameters supported by each component, please refer to the component documentation section.
+
+Last updated on January 5, 2025
+
+[Deploy with Dokploy](https://docs.shipany.ai/en/deploy/deploy-with-dokploy "Deploy with Dokploy")[New Page](https://docs.shipany.ai/en/tutorials/new-page "New Page")

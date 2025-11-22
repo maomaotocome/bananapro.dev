@@ -1,0 +1,147 @@
+使用指南
+
+[快速开始](https://shipany.ai/zh/docs/quick-start)
+
+定制开发
+
+[自定义主题](https://shipany.ai/zh/docs/development/theme)
+
+部署上线
+
+[部署到 Vercel](https://shipany.ai/zh/docs/deploy/vercel)[部署到 Cloudflare Workers](https://shipany.ai/zh/docs/deploy/cloudflare)[使用 Dokploy 部署](https://shipany.ai/zh/docs/deploy/dokploy)
+
+集成功能
+
+数据库
+
+[Supabase](https://shipany.ai/zh/docs/database/supabase)
+
+[登录鉴权](https://shipany.ai/zh/docs/auth)
+
+支付
+
+[![ShipAny](https://shipany.ai/_next/image?url=%2Flogo.png&w=64&q=75)ShipAny](https://shipany.ai/)
+
+搜索内容
+
+⌘K
+
+Supabase快速开始
+
+数据库
+
+# Supabase
+
+[Supabase](https://supabase.com/) 是一个以 PostgreSQL 为核心的云数据库开发平台，它围绕 PostgreSQL 构建，提供包括数据库、身份认证、实时订阅、文件存储和边缘函数等后端服务，并通过 RESTful 和 GraphQL API 将 PostgreSQL 的能力暴露给开发者，无需自己搭建后端服务。
+
+在 ShipAny 项目中，你可以使用 Supabase 来存储和管理你的数据。
+
+## [快速开始](#快速开始)
+
+你可以按照以下步骤，在 ShipAny 项目中接入 Supabase。
+
+注册账号
+
+访问 [Supabase](https://supabase.com/) 官网，注册一个 Supabase 账号。
+
+创建项目
+
+进入 [Supabase 控制台](https://supabase.com/dashboard)，创建一个项目。
+
+输入项目名称，点击 
+```
+Generate a password
+```
+，生成随机密码，点击 
+```
+Copy
+```
+ 按钮，复制密码。
+
+![](https://shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcreate-supabase-project.d958ee18.png&w=3840&q=75)
+
+获取数据库连接地址
+
+进入上一步创建的项目管理页面，点击顶部的 
+```
+Connect
+```
+ 按钮，切换到 
+```
+ORMs -> Drizzle
+```
+ 标签页，复制 
+```
+DATABASE_URL
+```
+ 的值。
+
+![](https://shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsupabase-database-url.5d6b769f.png&w=3840&q=75)
+
+把 
+```
+[YOUR-PASSWORD]
+```
+ 替换成上一步生成的随机密码，得到 Supabase 项目的数据库连接地址。类似这种：
+
+```
+postgresql://postgres.seilzcqsafesmugglqlk:xxxxxx@aws-1-ap-northeast-1.pooler.supabase.com:6543/postgres
+```
+
+测试数据库连接
+
+使用 
+```
+psql
+```
+ 工具，测试数据库是否能正常连接。
+
+```
+psql "postgresql://postgres.seilzcqsafesmugglqlk:xxxxxx@aws-1-ap-northeast-1.pooler.supabase.com:6543/postgres"
+```
+
+> 请自行搜索 
+> ```
+> psql
+> ```
+>  工具的安装方法。一般情况，在本地安装 
+> ```
+> PostgreSQL
+> ```
+>  后，会自带 
+> ```
+> psql
+> ```
+>  工具。
+
+配置数据库
+
+参考 [配置数据库](https://shipany.ai/zh/docs/quick-start#%E9%85%8D%E7%BD%AE%E6%95%B0%E6%8D%AE%E5%BA%93) 文档，为 ShipAny 项目配置数据库。
+
+[
+
+使用 Dokploy 部署
+
+Previous Page
+
+](https://shipany.ai/zh/docs/deploy/dokploy)[
+
+登录鉴权
+
+Next Page
+
+](https://shipany.ai/zh/docs/auth)
+
+### On this page
+
+[
+
+快速开始](#快速开始)
+
+×
+
+拖拽到此处完成下载
+
+图片将完成下载
+
+AIX智能下载器

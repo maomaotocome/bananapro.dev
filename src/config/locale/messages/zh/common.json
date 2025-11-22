@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "title": "ShipAny 模板二",
-    "description": "ShipAny 是用于构建 AI SaaS 创业项目的 NextJS 脚手架。提供丰富模板和组件，助您快速上线产品。",
-    "keywords": "shipany, shipany-boilerplate, shipany-template-two-demo"
+    "title": "Banana Pro - Nano Banana Pro 中文工具平台 | Google AI 图像生成器",
+    "description": "使用 Nano Banana Pro (Google Gemini 3 Pro Image) 在线生成高质量AI图像。提供免费生成器、系统教程、1000+提示词模板、API集成文档。支持4K分辨率、文字渲染、批量生成。",
+    "keywords": "nano banana pro, gemini 3 pro image, google ai 图像生成, AI图像生成器, 提示词库, 在线生成器, API集成"
   },
   "sign": {
     "sign_in_title": "登录",

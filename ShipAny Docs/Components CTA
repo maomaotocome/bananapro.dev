@@ -1,0 +1,50 @@
+# CTA
+
+## CTA (Call to Action)
+
+![cta](https://r2.trys.ai/imgs/3iut4b990-1735392152609.png)
+
+## custom CTA in page
+
+page.tsx
+
+```
+import CTA from "@/components/blocks/cta";
+import { CTA as CTAType } from "@/types/blocks/cta";
+export default function Page() {
+  // custom CTA data
+  const cta: CTAType =  {
+    "title": "Ship your first AI SaaS Startup",
+    "description": "Start from here, with ShipAny.",
+    "buttons": [
+      {
+        "title": "Get ShipAny",
+        "url": "/#pricing"
+      }
+    ]
+  }
+  return <>
+      <CTA cta={cta} />
+      // ...other components
+    </>
+  );
+}
+```
+
+## CTA Type[](#cta-type)
+
+types/blocks/cta.d.ts
+
+```
+import { Button } from "@/types/blocks/button";
+export interface CTA {
+  disabled?: boolean;
+  title?: string;
+  description?: string;
+  buttons?: Button[];
+}
+```
+
+Last updated on December 28, 2024
+
+[FAQ](https://docs.shipany.ai/en/components/faq "FAQ")[Footer](https://docs.shipany.ai/en/components/footer "Footer")

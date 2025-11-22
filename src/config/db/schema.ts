@@ -539,3 +539,113 @@ export const chatMessage = pgTable(
     index('idx_chat_message_user_id').on(table.userId, table.status),
   ]
 );
+
+// Nano Banana Pro Tables
+export const imageTask = pgTable(
+  'image_task',
+  {
+    id: text('id').primaryKey(),
+    userId: text('user_id')
+      .notNull()
+      .references(() => user.id, { onDelete: 'cascade' }),
+    prompt: text('prompt').notNull(),
+    negativePrompt: text('negative_prompt'),
+    resolution: text('resolution').notNull(), // '1k', '2k', '4k'
+    aspectRatio: text('aspect_ratio').notNull(), // '1:1', '16:9', '9:16', '4:3', '3:4'
+    numImages: integer('num_images').default(1).notNull(),
+    imageUrls: text('image_urls'), // JSON array of generated image URLs
+    status: text('status').notNull(), // pending, processing, completed, failed
+    creditsUsed: integer('credits_used').notNull(),
+    seed: integer('seed'),
+    guidanceScale: integer('guidance_scale'),
+    metadata: text('metadata'), // JSON for additional info
+    slug: text('slug').unique(), // URL-friendly slug for /gallery/[slug]
+    views: integer('views').default(0).notNull(), // For "Most Popular" sorting
+    likes: integer('likes').default(0).notNull(),
+    isPublic: boolean('is_public').default(true).notNull(), // Published to gallery
+    createdAt: timestamp('created_at').defaultNow().notNull(),
+    updatedAt: timestamp('updated_at')
+      .$onUpdate(() => new Date())
+      .notNull(),
+    deletedAt: timestamp('deleted_at'),
+  },
+  (table) => [
+    // Query user's image tasks by status
+    index('idx_image_task_user_status').on(table.userId, table.status),
+    // Query public gallery images sorted by views (Most Popular)
+    index('idx_image_task_public_views').on(
+      table.isPublic,
+      table.views,
+      table.createdAt
+    ),
+    // Query public gallery images sorted by creation time (Latest)
+    index('idx_image_task_public_latest').on(table.isPublic, table.createdAt),
+    // Search by slug for /gallery/[slug] pages
+    index('idx_image_task_slug').on(table.slug),
+  ]
+);
+
+export const promptTemplate = pgTable(
+  'prompt_template',
+  {
+    id: text('id').primaryKey(),
+    userId: text('user_id').references(() => user.id, { onDelete: 'cascade' }), // null for admin-created templates
+    category: text('category').notNull(), // 'animals', 'sci-fi', 'marketing', 'infographics', etc.
+    title: text('title').notNull(),
+    prompt: text('prompt').notNull(),
+    negativePrompt: text('negative_prompt'),
+    tags: text('tags'), // JSON array of tags
+    coverImage: text('cover_image'), // Cover/preview image for prompt template
+    exampleImageUrl: text('example_image_url'), // Example result image
+    recommendedResolution: text('recommended_resolution'), // '1k', '2k', '4k'
+    recommendedAspectRatio: text('recommended_aspect_ratio'), // '1:1', '16:9', etc.
+    likes: integer('likes').default(0).notNull(),
+    uses: integer('uses').default(0).notNull(), // Track how many times used
+    isPublic: boolean('is_public').default(true).notNull(),
+    isFeatured: boolean('is_featured').default(false).notNull(), // Featured on homepage
+    status: text('status').notNull(), // active, archived
+    createdAt: timestamp('created_at').defaultNow().notNull(),
+    updatedAt: timestamp('updated_at')
+      .$onUpdate(() => new Date())
+      .notNull(),
+    deletedAt: timestamp('deleted_at'),
+  },
+  (table) => [
+    // Query prompts by category and status
+    index('idx_prompt_template_category_status').on(
+      table.category,
+      table.status
+    ),
+    // Query featured prompts for homepage
+    index('idx_prompt_template_featured').on(table.isFeatured, table.status),
+    // Query most used prompts
+    index('idx_prompt_template_uses').on(table.uses, table.status),
+  ]
+);
+
+export const userFavorite = pgTable(
+  'user_favorite',
+  {
+    id: text('id').primaryKey(),
+    userId: text('user_id')
+      .notNull()
+      .references(() => user.id, { onDelete: 'cascade' }),
+    imageTaskId: text('image_task_id').references(() => imageTask.id, {
+      onDelete: 'cascade',
+    }),
+    promptTemplateId: text('prompt_template_id').references(
+      () => promptTemplate.id,
+      { onDelete: 'cascade' }
+    ),
+    createdAt: timestamp('created_at').defaultNow().notNull(),
+  },
+  (table) => [
+    // Query user's favorite images
+    index('idx_user_favorite_user_image').on(table.userId, table.imageTaskId),
+    // Query user's favorite prompts
+    index('idx_user_favorite_user_prompt').on(
+      table.userId,
+      table.promptTemplateId
+    ),
+  ]
+);

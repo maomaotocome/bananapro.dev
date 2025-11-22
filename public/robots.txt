@@ -1,7 +1,20 @@
 User-agent: *
 Disallow: /*?*q=
-Disallow: /privacy-policy
-Disallow: /terms-of-service
 Disallow: /settings/*
 Disallow: /activity/*
 Disallow: /admin/*
+Disallow: /api/*
+Disallow: /sign-in
+Disallow: /sign-up
+
+# Allow important pages
+Allow: /
+Allow: /nano-banana-pro
+Allow: /prompts
+Allow: /gallery
+Allow: /pricing
+Allow: /blog
+
+# Sitemaps
+Sitemap: https://bananapro.dev/sitemap.xml
+Sitemap: https://bananapro.dev/image-sitemap.xml

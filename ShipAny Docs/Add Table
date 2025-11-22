@@ -1,0 +1,19 @@
+# ShipAny Doc
+
+## 添加表格视图
+
+在创建完管理后台布局之后，你可以新建一个 页面，用数据表的形式管理数据。
+
+ShipAny 内置了一个表格视图组件，可以快速渲染一个数据表格，用于各类列表形式的数据展示。
+
+比如 用户列表 / 订单列表等。
+
+## 渲染数据表格[](#渲染数据表格)
+
+你只需要 import 表格视图组件 ，定义数据表格字段，再传递一份 data 即可。
+
+参考系统内置的后台管理系统， 用户列表页面实现逻辑：
+
+Last updated on January 24, 2025
+
+[Admin Layout](https://docs.shipany.ai/en/admin-system/layout "Admin Layout")[Image Generation](https://docs.shipany.ai/en/ai-integrations/image-generation "Image Generation")

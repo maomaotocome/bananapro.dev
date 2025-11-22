@@ -1,0 +1,83 @@
+# ShipAny Doc
+
+## Authentication
+
+ShipAny currently supports three login methods: Google Login / Google One-Tap Login / Github Login.
+
+> Other login methods will be integrated gradually. You can also refer to the [next-auth](https://authjs.dev/getting-started/installation?framework=Next.js) documentation to implement them yourself.
+
+## Generate Auth Secret[](#generate-auth-secret)
+
+Run in terminal:
+
+This generates a 32-byte random string to use as Auth Secret
+
+Modify the value in your environment variables:
+
+## Google Login[](#google-login)
+
+1.  Sign in to [Google Cloud Console](https://console.cloud.google.com/apis/credentials)
+
+Create a new project, go to the Credentials management page of the new project, and create an OAuth Client ID
+
+![google-console](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fgoogle-console.9d697c36.png&w=3840&q=75)
+
+2.  Configure the necessary callback information according to your project’s port and production domain
+-   Local development configuration
+-   Production configuration
+
+![google-clientid](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fgoogle-clientid2.7a823626.png&w=3840&q=75)
+
+After creating the OAuth Client ID, you’ll receive a Client ID and Client Secret
+
+3.  Modify and in your configuration file
+
+Enable Google login:
+
+## Google One-Tap Login[](#google-one-tap-login)
+
+First, follow the Google login steps to obtain and
+
+Modify and in your configuration file
+
+Enable Google One-Tap login:
+
+> The used for Google One-Tap login should be the same as the configured for Google login.
+
+## Github Login[](#github-login)
+
+1.  Go to [Github Developer Settings](https://github.com/settings/applications/new)
+
+Create a new OAuth app
+
+2.  Fill in the OAuth app configuration information
+
+![github-callback](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fgithub-callback2.df99adc1.png&w=3840&q=75)
+
+> For development and production environments, you need to create two different OAuth apps with different callback URLs.
+
+3.  Enter the OAuth app, copy the and
+    
+4.  Modify and in your configuration file
+
+Enable Github login:
+
+## Login Preview[](#login-preview)
+
+1.  Click the login button to open the login popup
+
+![login-preview](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogin-preview.256b817b.png&w=3840&q=75)
+
+2.  When users enter the homepage, they’ll be prompted with one-tap login
+
+![google-onetap](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fgoogle-onetap.1d1d4612.png&w=3840&q=75)
+
+## References[](#references)
+
+-   [next-auth](https://authjs.dev/getting-started/installation?framework=Next.js)
+-   [Google OAuth](https://authjs.dev/getting-started/providers/google)
+-   [Github OAuth](https://authjs.dev/getting-started/providers/github)
+
+Last updated on March 1, 2025
+
+[Database](https://docs.shipany.ai/en/features/database "Database")[Analytics](https://docs.shipany.ai/en/features/analytics "Analytics")

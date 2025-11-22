@@ -1,0 +1,56 @@
+# ShipAny Doc
+
+## Blog
+
+ShipAny has a built-in CMS system for blog content management with multi-language support.
+
+## Configuring CMS[](#configuring-cms)
+
+First, make sure you have completed the [database configuration](https://docs.shipany.ai/en/features/database).
+
+To visually manage blog content, you need to [configure the admin dashboard](https://docs.shipany.ai/en/admin-system/admin).
+
+You need to create a database table to store blog content:
+
+## Managing Blog Content[](#managing-blog-content)
+
+1.  Access the blog admin panel
+
+View the blog list. (Empty by default)
+
+![listposts](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flistposts.d6fd4d7e.png&w=3840&q=75)
+
+2.  Add blog content
+
+The blog title and access route (slug) are required fields. Multi-language support is enabled by default, and you need to select the corresponding language.
+
+![addpost](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Faddpost.7355875d.png&w=3840&q=75)
+
+3.  View blog content
+
+Open the blog route to view the blog content
+
+![viewpost](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fviewpost.3f246701.png&w=3840&q=75)
+
+4.  View blog list
+
+Visit the blog list frontend route to see the blog content added in the admin panel.
+
+![posts](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fposts.02defc64.png&w=3840&q=75)
+
+## Configuring Blog Routes[](#configuring-blog-routes)
+
+The default blog route is . After adding blog content following the steps above, you can add navigation items in the JSON files to display the blog list entry.
+
+If you want to use different blog routes, such as:
+
+-   to access the blog list
+-   to access blog details
+
+You need to add custom folders and refer to the folder to organize your custom code.
+
+![blogpage](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fblogpage.50bcf336.png&w=3840&q=75)
+
+Last updated on January 25, 2025
+
+[SEO](https://docs.shipany.ai/en/features/seo "SEO")[Resend](https://docs.shipany.ai/en/features/email/resend "Resend")

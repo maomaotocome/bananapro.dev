@@ -1,0 +1,38 @@
+# ShipAny Doc
+
+## Video Generation
+
+ShipAny uses [ai-sdk](https://sdk.vercel.ai/docs/introduction) as its foundation library, combined with custom Providers to support mainstream video generation models available in the market.
+
+## Using Kling AI’s Video Model[](#using-kling-ais-video-model)
+
+First, you need to top up your Video Generation API credit on [Kling AI](https://klingai.com/dev-center) and [create an API Key](https://console.klingai.com/console/access-control/accesskey-management).
+
+1.  Set up environment variables
+2.  Generate video
+
+> Note: Here we use ShipAny’s custom method and custom Provider: , which has a different import path from the providers under .
+
+For parameters supported by , refer to [Kling Text to Video API documentation](https://docs.qingque.cn/d/home/eZQCQxBrX8eeImjK6Ddz5iOi5?identityId=1oEG9JKKMFv#section=h.8vyxsc2164gx)
+
+> Generating a 5s video with the kling-v1-6 model takes approximately 4 minutes. The kling-v1 model takes even longer.
+
+> The generateVideo method generates video synchronously by default, meaning you need to wait for the video generation to complete before disconnecting from the server.
+
+3.  Preview
+
+Your browser does not support the video tag.
+
+## Saving Videos to Local Files[](#saving-videos-to-local-files)
+
+Videos generated through are returned as an array of encoded strings.
+
+You can refer to the code below to save the video content to local files.
+
+## References[](#references)
+
+-   [Kling AI Documentation](https://docs.qingque.cn/d/home/eZQAmVjsdCh45-NZ2-_XyYRmG)
+
+Last updated on January 13, 2025
+
+[Image Generation](https://docs.shipany.ai/en/ai-integrations/image-generation "Image Generation")[Text Generation](https://docs.shipany.ai/en/ai-integrations/text-generation "Text Generation")

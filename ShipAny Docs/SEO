@@ -1,0 +1,67 @@
+# ShipAny Doc
+
+## SEO
+
+ShipAny implements various SEO optimizations to help your project achieve better rankings in search engines.
+
+Before launching your project, you need to configure some website content:
+
+## Configure Multilingual Content[](#configure-multilingual-content)
+
+In the directory, configure page content through files. Chinese and English are supported by default. In the directory, you’ll find and files. Before project launch, modify the content to match your project.
+
+You can use AI to help generate content:
+
+![i18n-message](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fi18n-message.af671955.png&w=3840&q=75)
+
+## Configure Sitemap[](#configure-sitemap)
+
+Modify the file to configure your site information:
+
+Modify content as needed:
+
+## Website SEO Review[](#website-seo-review)
+
+1.  Download the [AITDK](https://aitdk.com/extension) browser extension
+    
+2.  Check if the website homepage’s title / description / Canonical are appropriate
+
+![aitdk1](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Faitdk1.2c5c1695.png&w=3840&q=75)
+
+3.  Adjust Keyword Density
+
+Use AI to help modify the webpage content in json files under , adjusting the density of your website’s main keywords. (Around 3% is reasonable)
+
+![aitdk2](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Faitdk2.ac2a1ef4.png&w=3840&q=75)
+
+4.  Review Page Structure
+
+ShipAny has optimized the content structure of the default landing page. If you have custom page components, check if the page structure is appropriate.
+
+![aitdk3](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Faitdk3.8f898344.png&w=3840&q=75)
+
+5.  SSR Detection
+
+Enable SSR Check in the AITDK plugin’s Issues panel to verify if the webpage is server-side rendered.
+
+![aitdk4](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Faitdk4.03861dcd.png&w=3840&q=75)
+
+## Metadata Configuration[](#metadata-configuration)
+
+If you create new page routes (page.tsx), configure the Metadata information for the new pages.
+
+Setting independent title / description / canonical information for subpages benefits SEO.
+
+![metadata](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmetadata.662c7b07.png&w=3840&q=75)
+
+## Connect to GSC[](#connect-to-gsc)
+
+After your website goes live, add your site to [Google Search Console](https://search.google.com/search-console) to view website search traffic and rankings.
+
+Manually submit your sitemap:
+
+![gsc](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fgsc.e2a9e3a1.png&w=3840&q=75)
+
+Last updated on January 24, 2025
+
+[Storage](https://docs.shipany.ai/en/features/storage "Storage")[Blog](https://docs.shipany.ai/en/features/blog "Blog")

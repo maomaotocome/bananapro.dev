@@ -28,4 +28,10 @@ export const envConfigs = {
   db_singleton_enabled: process.env.DB_SINGLETON_ENABLED || 'false',
   auth_url: process.env.AUTH_URL || process.env.NEXT_PUBLIC_APP_URL || '',
   auth_secret: process.env.AUTH_SECRET ?? '', // openssl rand -base64 32
+  google_gemini_api_key: process.env.GOOGLE_GEMINI_API_KEY ?? '',
+  google_gemini_model:
+    process.env.GOOGLE_GEMINI_MODEL ?? 'gemini-3.0-pro-image',
+  google_gemini_api_base:
+    process.env.GOOGLE_GEMINI_API_BASE ??
+    'https://generativelanguage.googleapis.com/v1beta/models',
 };

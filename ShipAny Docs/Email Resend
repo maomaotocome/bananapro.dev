@@ -1,0 +1,57 @@
+# ShipAny Doc
+
+## Resend
+
+ShipAny supports using [Resend](https://resend.com/) to send emails, which can be used for scenarios such as sending email verification codes, payment notifications, marketing emails, and more.
+
+## Resend Setup[](#resend-setup)
+
+1.  Register an account on [Resend](https://resend.com/) and log into the dashboard
+    
+2.  Add a domain in the [Resend dashboard](https://resend.com/domains), configure DNS records, and verify the domain
+    
+3.  Create an API key in the [Resend dashboard](https://resend.com/api-keys) and copy the API key
+
+## ShipAny Configuration[](#shipany-configuration)
+
+In your ShipAny project configuration file, fill in the Resend-related configuration information.
+
+-   Development environment configuration file
+-   Production environment configuration file /
+-   The API key created in the Resend dashboard
+-   Sender email address, the prefix can be customized, but the domain needs to be added and verified in the Resend dashboard first
+
+For example, if the email domain configured in the Resend dashboard is , then the sender email can be configured as / / , etc.
+
+## Sending Emails[](#sending-emails)
+
+In places where you need to send emails, choose the appropriate sending method based on the specific scenario.
+
+### Sending Text Emails[](#sending-text-emails)
+
+### Sending HTML Emails[](#sending-html-emails)
+
+### Sending Template Emails[](#sending-template-emails)
+
+1.  First, create an email template, for example in: :
+2.  Import the template and send the email:
+
+### Using React Email[](#using-react-email)
+
+[React Email](https://react.email/) comes with a large number of email components that make it easier to create email templates.
+
+1.  Install React Email component library
+2.  Create an email template
+
+For example, write content in :
+
+3.  Import the template and send the email:
+
+Besides implementing email templates yourself, you can also choose a template from the [React Email template marketplace](https://demo.react.email/preview/notifications/github-access-token?view=source&width=600&height=645), modify it, and use it directly.
+
+## References[](#references)
+
+-   [Resend Integration Documentation](https://resend.com/docs/send-with-nextjs)
+-   [React Email Integration Documentation](https://react.email/docs/integrations/resend)
+
+[Blog](https://docs.shipany.ai/en/features/blog "Blog")[Stripe](https://docs.shipany.ai/en/features/payment/stripe "Stripe")

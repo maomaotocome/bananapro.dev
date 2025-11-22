@@ -1,0 +1,67 @@
+# ShipAny Doc
+
+## API Calls
+
+## Creating an API[](#creating-an-api)
+
+> Creating new APIs in ShipAny follows the same rules as [creating new APIs](https://nextjs.org/docs/14/app/building-your-application/routing/route-handlers) in the NextJS framework.
+
+1.  Create an API folder under the 
+    ```
+    app/api
+    ```
+     directory and create a new 
+    ```
+    route.ts
+    ```
+     file
+    
+2.  Implement the API business logic
+
+app/api/ping/route.ts
+
+```
+import { respData, respErr } from "@/lib/resp";
+export async function POST(req: Request) {
+  try {
+    const { message } = await req.json();
+    if (!message) {
+      return respErr("invalid params");
+    }
+    return respData({
+      pong: `received message: ${message}`,
+    });
+  } catch (e) {
+    console.log("test failed:", e);
+    return respErr("test failed");
+  }
+}
+```
+
+## Debugging the API[](#debugging-the-api)
+
+1.  Debug the API using the 
+    ```
+    curl
+    ```
+     command in terminal
+
+Terminal
+
+```
+curl -X POST -H "Content-Type: application/json" \
+    -d '{"message": "hello"}' \
+    http://localhost:3000/api/ping
+```
+
+2.  Or debug the API using VS Code’s [REST Client plugin](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
+
+![ping-api](https://docs.shipany.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fping-api.72b2e363.png&w=3840&q=75)
+
+## References[](#references)
+
+-   [NextJS Framework API Handlers](https://nextjs.org/docs/14/app/building-your-application/routing/route-handlers)
+
+Last updated on January 5, 2025
+
+[New Components](https://docs.shipany.ai/en/tutorials/new-components "New Components")[Edit Agreement](https://docs.shipany.ai/en/tutorials/edit-agreement "Edit Agreement")

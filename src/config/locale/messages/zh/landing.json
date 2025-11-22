@@ -2,10 +2,10 @@
   "header": {
     "id": "header",
     "brand": {
-      "title": "ShipAny Two",
+      "title": "Banana Pro",
       "logo": {
         "src": "/logo.png",
-        "alt": "ShipAny Two"
+        "alt": "Banana Pro"
       },
       "url": "/"
     },
@@ -27,26 +27,26 @@
           "icon": "DollarSign"
         },
         {
-          "title": "AI",
+          "title": "工具",
           "icon": "RiRobot2Line",
           "children": [
             {
-              "title": "AI 图片生成器",
-              "description": "使用 AI 生成图片",
-              "url": "/ai-image-generator",
+              "title": "在线生成器",
+              "description": "使用 Nano Banana Pro 生成高质量图像",
+              "url": "/generator",
               "icon": "RiImage2Line"
             },
             {
-              "title": "AI 音乐生成器",
-              "description": "使用 AI 生成美妙的音乐",
-              "url": "/ai-music-generator",
-              "icon": "RiMusic2Line"
+              "title": "提示词库",
+              "description": "1000+ 精选提示词模板",
+              "url": "/prompts",
+              "icon": "RiLightbulbLine"
             },
             {
-              "title": "AI 聊天机器人",
-              "description": "与 AI 聊天机器人对话",
-              "url": "/chat",
-              "icon": "RiMessage2Line"
+              "title": "API 文档",
+              "description": "开发者集成指南",
+              "url": "/docs/api",
+              "icon": "RiCodeLine"
             }
           ]
         },
@@ -86,33 +86,33 @@
   },
   "hero": {
     "id": "hero",
-    "title": "一小时快速上线你的 AI 创业项目",
-    "highlight_text": "一小时",
-    "description": "ShipAny 是用于构建 AI SaaS 创业项目的 NextJS 项目模板。<br/>集成常用功能，快速上线你的产品。",
+    "title": "Nano Banana Pro 最全面的中文工具平台",
+    "highlight_text": "最全面",
+    "description": "使用 Google 最先进的 Gemini 3 Pro Image 模型<br/>在线生成高质量 AI 图像，支持 4K 分辨率和完美文字渲染",
     "announcement": {
-      "badge": "全新",
-      "title": "🎉 ShipAny 模板二已发布",
-      "url": "/pricing"
+      "badge": "最新",
+      "title": "🎉 Nano Banana Pro 刚刚发布 - 抢先体验",
+      "url": "/generator"
     },
-    "tip": "🎁 前 1000 名用户特价优惠",
+    "tip": "🎁 新用户免费获得 20 积分",
     "buttons": [
       {
-        "title": "立即开始",
+        "title": "免费开始生成",
         "icon": "Zap",
-        "url": "/pricing",
+        "url": "/generator",
         "target": "_self",
         "variant": "default"
       },
       {
-        "title": "阅读文档",
+        "title": "查看教程",
         "icon": "BookOpenText",
         "url": "/docs",
-        "target": "_blank",
+        "target": "_self",
         "variant": "outline"
       }
     ],
     "show_avatars": true,
-    "avatars_tip": "999+ 用户在使用 ShipAny 上站",
+    "avatars_tip": "1000+ 用户正在使用 Banana Pro 生成图像",
     "show_award": false,
     "image": {
       "src": "/imgs/features/admin.png",
@@ -124,8 +124,22 @@
     }
   },
   "logos": {
-    "title": "ShipAny 使用以下技术栈构建",
+    "title": "基于 Google 最先进的 AI 技术",
     "items": [
+      {
+        "title": "Google DeepMind",
+        "image": {
+          "src": "/imgs/logos/google.svg",
+          "alt": "Google DeepMind"
+        }
+      },
+      {
+        "title": "Gemini 3 Pro",
+        "image": {
+          "src": "/imgs/logos/gemini.svg",
+          "alt": "Gemini 3 Pro"
+        }
+      },
       {
         "title": "Next.js",
         "image": {
@@ -134,24 +148,10 @@
         }
       },
       {
-        "title": "React",
-        "image": {
-          "src": "/imgs/logos/react.svg",
-          "alt": "React"
-        }
-      },
-      {
         "title": "TailwindCSS",
         "image": {
           "src": "/imgs/logos/tailwindcss.svg",
           "alt": "TailwindCSS"
-        }
-      },
-      {
-        "title": "Shadcn/UI",
-        "image": {
-          "src": "/imgs/logos/shadcn.svg",
-          "alt": "Shadcn/UI"
         }
       },
       {
@@ -165,83 +165,83 @@
   },
   "introduce": {
     "id": "introduce",
-    "title": "ShipAny 是什么？",
+    "title": "什么是 Nano Banana Pro？",
     "label": "产品简介",
-    "description": "ShipAny 是专为 AI SaaS 创业项目打造的 NextJS 脚手架，包括丰富模板、组件及文档。",
+    "description": "Nano Banana Pro (Gemini 3 Pro Image) 是 Google DeepMind 于2025年11月20日发布的最先进 AI 图像生成模型，拥有业界最强的文字渲染能力。",
     "image": {
       "src": "/imgs/features/landing-page.png",
       "alt": "introduce"
     },
     "items": [
       {
-        "title": "开箱即用的模板",
-        "description": "从数十款生产级 AI SaaS 模板中选择，快速开启你的项目。",
-        "icon": "RiNextjsFill",
+        "title": "完美文字渲染",
+        "description": "业界最佳的图像内文字生成能力，准确率高达 94%，远超 Midjourney 的 71%。",
+        "icon": "RiTextWrap",
         "image": {
           "src": "/imgs/features/1.png",
-          "alt": "introduce"
+          "alt": "文字渲染"
         }
       },
       {
-        "title": "基础设施搭建",
-        "description": "内置最佳实践，即刻拥有可扩展的基础设施。",
-        "icon": "RiDatabase2Line",
+        "title": "4K 高清输出",
+        "description": "支持 1K、2K、4K 多种分辨率，满足专业级生产需求。",
+        "icon": "RiHdLine",
         "image": {
           "src": "/imgs/features/2.png",
-          "alt": "introduce"
+          "alt": "高清输出"
         }
       },
       {
-        "title": "极速部署",
-        "description": "AI SaaS 产品快速上线，助力小时级交付。",
-        "icon": "RiCloudyFill",
+        "title": "实时知识整合",
+        "description": "连接 Google Search，生成包含实时信息的图像，如天气、体育比分等。",
+        "icon": "RiSearchLine",
         "image": {
           "src": "/imgs/features/3.png",
-          "alt": "introduce"
+          "alt": "知识整合"
         }
       },
       {
-        "title": "AI 集成",
-        "description": "通过内置的 AI SDK，轻松为你的项目集成 AI 能力。",
-        "icon": "RiRobot2Line",
+        "title": "多图融合",
+        "description": "最多融合 14 张图片，保持最多 5 个人物的一致性，高保真人像处理。",
+        "icon": "RiImageAddLine",
         "image": {
           "src": "/imgs/features/4.png",
-          "alt": "introduce"
+          "alt": "多图融合"
         }
       }
     ]
   },
   "benefits": {
     "id": "benefits",
-    "title": "为何选择 ShipAny",
-    "label": "产品优势",
-    "description": "你获得一切 AI 创业所需——从开箱即用的模板到专业技术支持。",
+    "title": "为何选择 Banana Pro",
+    "label": "平台优势",
+    "description": "不只是生成器——完整的工具生态系统，助您充分发挥 Nano Banana Pro 的潜力。",
     "items": [
       {
-        "title": "全栈解决方案",
-        "description": "基于 Next.js，集成认证、支付、AI，一站式开箱即用。",
-        "icon": "RiNextjsFill",
+        "title": "一站式工具平台",
+        "description": "在线生成器、提示词库、教程中心、API 文档，您需要的一切都在这里。",
+        "icon": "RiToolsLine",
         "image": {
           "src": "/imgs/features/user-billing.png",
-          "alt": "benefits"
+          "alt": "工具平台"
         }
       },
       {
-        "title": "丰富模板库",
-        "description": "多样的 AI SaaS 模板，点击即用，涵盖聊天、图像生成等多场景。",
-        "icon": "RiClapperboardAiLine",
+        "title": "1000+ 提示词模板",
+        "description": "精心策划的提示词库，覆盖电商、营销、设计等多个场景，一键复制使用。",
+        "icon": "RiLightbulbFlashLine",
         "image": {
           "src": "/imgs/features/admin-settings.png",
-          "alt": "benefits"
+          "alt": "提示词库"
         }
       },
       {
-        "title": "专属技术指导",
-        "description": "享受专属技术支持与开发者社区，为你的成功保驾护航。",
-        "icon": "RiCodeFill",
+        "title": "系统化教程体系",
+        "description": "从零到精通的完整教程，帮助您快速掌握 Nano Banana Pro 的所有功能。",
+        "icon": "RiBookOpenLine",
         "image": {
           "src": "/imgs/features/landing-page.png",
-          "alt": "benefits"
+          "alt": "教程体系"
         }
       }
     ]
@@ -293,38 +293,38 @@
   },
   "features": {
     "id": "features",
-    "title": "ShipAny 核心功能",
-    "description": "一切你需要的工具，助力 AI SaaS 项目高效上线。",
+    "title": "Banana Pro 核心功能",
+    "description": "最全面的 Nano Banana Pro 工具集，从在线生成到 API 集成。",
     "items": [
       {
-        "title": "Next.js 项目模板",
-        "description": "生产就绪、支持 SEO 与多语言的 Next.js 脚手架。",
-        "icon": "RiNextjsFill"
+        "title": "在线图像生成器",
+        "description": "直观的界面，输入提示词即可生成高质量图像，支持多种分辨率和宽高比。",
+        "icon": "RiImage2Line"
       },
       {
-        "title": "身份认证与支付",
-        "description": "集成谷歌 OAuth、一键登录，以及 Stripe 支付。",
-        "icon": "RiKey2Fill"
+        "title": "1000+ 提示词模板",
+        "description": "精选提示词库，覆盖电商产品图、营销海报、信息图表等多个场景。",
+        "icon": "RiLightbulbLine"
       },
       {
-        "title": "数据基础设施",
-        "description": "内置 Supabase，稳定可靠的数据存储。",
-        "icon": "RiDatabase2Line"
+        "title": "完整教程体系",
+        "description": "从快速入门到高级技巧，系统化的图文和视频教程助您精通 Nano Banana Pro。",
+        "icon": "RiBookOpenLine"
       },
       {
-        "title": "一键部署",
-        "description": "自动化部署到 Vercel 或 Cloudflare，极速上线。",
-        "icon": "RiCloudy2Fill"
+        "title": "API 集成文档",
+        "description": "详细的 API 文档和代码示例，轻松将 Nano Banana Pro 集成到您的应用中。",
+        "icon": "RiCodeLine"
       },
       {
-        "title": "商业分析",
-        "description": "集成 Google Analytics、Search Console，助力业务增长。",
-        "icon": "RiBarChart2Line"
+        "title": "生成历史管理",
+        "description": "自动保存您的所有生成记录，支持收藏、搜索和批量下载。",
+        "icon": "RiHistoryLine"
       },
       {
-        "title": "AI 原生基础设施",
-        "description": "预置 AI 集成、积分系统和 API 售卖能力。",
-        "icon": "RiRobot2Line"
+        "title": "积分系统",
+        "description": "灵活的积分制度，多种套餐选择，按需购买，物超所值。",
+        "icon": "RiCoinLine"
       }
     ]
   },
