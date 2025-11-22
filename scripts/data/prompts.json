@@ -1,0 +1,502 @@
+[
+  {
+    "category": "fantasy",
+    "title": "Wizard Tower Library",
+    "prompt": "A wizard's tower library with floating books and magical artifacts, spiral staircase, stained glass windows casting colorful light, fantasy interior",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "portraits",
+    "title": "Royal Court Portrait",
+    "prompt": "A renaissance-style royal court portrait, ornate golden frame, rich velvet robes, regal pose, classical oil painting technique",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "nature",
+    "title": "Autumn Forest Path",
+    "prompt": "A winding path through a forest in peak autumn colors, golden and red leaves covering the ground, morning mist, warm sunlight filtering through trees",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "abstract",
+    "title": "Cosmic Nebula Swirl",
+    "prompt": "A swirling cosmic nebula with vibrant purples, blues and pinks, star formation, space abstract art, galaxy texture, astronomical beauty",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "animals",
+    "title": "Majestic Lion Portrait",
+    "prompt": "A majestic lion with a flowing golden mane, standing on a rocky outcrop at sunset, dramatic lighting, photorealistic, 8k resolution",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": true
+  },
+  {
+    "category": "food",
+    "title": "Japanese Sushi Platter",
+    "prompt": "An exquisite Japanese sushi platter with fresh sashimi, perfectly formed nigiri, artistic presentation, black slate, minimalist style",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "fashion",
+    "title": "Jewelry Macro Shot",
+    "prompt": "A macro shot of fine jewelry with diamonds and gold, sparkling reflections, black velvet background, high-end jewelry photography",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "nature",
+    "title": "Northern Lights Over Mountains",
+    "prompt": "Spectacular aurora borealis dancing over snow-capped mountains, reflecting in a perfectly still lake, stars visible, long exposure photography style",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": true
+  },
+  {
+    "category": "portraits",
+    "title": "Vintage Film Noir",
+    "prompt": "A classic film noir portrait, dramatic shadows, fedora hat, mysterious atmosphere, black and white, 1940s Hollywood style",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "fantasy",
+    "title": "Dragon and Castle",
+    "prompt": "A magnificent dragon perched on a medieval castle tower, breathing fire against a stormy sky, epic fantasy scene, detailed scales and wings",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": true
+  },
+  {
+    "category": "sci-fi",
+    "title": "Cyberpunk City Street",
+    "prompt": "A neon-lit cyberpunk city street at night, holographic advertisements, flying vehicles, rain-slicked pavement reflecting lights, blade runner aesthetic",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": true
+  },
+  {
+    "category": "abstract",
+    "title": "Flowing Liquid Metal",
+    "prompt": "Abstract flowing liquid metal in gold and silver, organic shapes, reflections and refractions, high contrast, 3D render, premium look",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": true
+  },
+  {
+    "category": "architecture",
+    "title": "Modern Minimalist Home",
+    "prompt": "A modern minimalist home with floor-to-ceiling windows, infinity pool, mountain views, clean lines, architectural photography, golden hour",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "business",
+    "title": "Growth Chart Concept",
+    "prompt": "Abstract business growth concept with ascending arrow, graph elements, success theme, blue and green colors, clean corporate design",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "food",
+    "title": "Gourmet Burger Stack",
+    "prompt": "A towering gourmet burger with melted cheese, crispy bacon, fresh vegetables, sesame seed bun, dramatic side lighting, food photography",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": true
+  },
+  {
+    "category": "abstract",
+    "title": "Neural Network Visualization",
+    "prompt": "Abstract visualization of a neural network, glowing nodes and connections, deep learning concept, blue and purple color scheme, digital art",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "nature",
+    "title": "Tropical Waterfall Paradise",
+    "prompt": "A hidden tropical waterfall cascading into an emerald pool, lush green vegetation, rainbow in the mist, paradise landscape, photorealistic",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "fantasy",
+    "title": "Enchanted Forest",
+    "prompt": "An enchanted forest with glowing mushrooms and fireflies, ancient trees with faces, magical mist, fantasy illustration style, ethereal lighting",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "portraits",
+    "title": "Elegant Fashion Portrait",
+    "prompt": "An elegant fashion portrait of a woman in haute couture, dramatic lighting, strong pose, editorial photography style, high-end magazine quality",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": true
+  },
+  {
+    "category": "fashion",
+    "title": "Luxury Handbag Display",
+    "prompt": "A luxury designer handbag on marble pedestal, soft studio lighting, premium materials visible, high-end product photography, editorial style",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": true
+  },
+  {
+    "category": "business",
+    "title": "Modern Office Space",
+    "prompt": "A modern open-plan office with natural light, green plants, collaborative spaces, minimalist furniture, productive atmosphere, commercial photography",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "architecture",
+    "title": "Treehouse Village",
+    "prompt": "A magical treehouse village connected by rope bridges, warm lantern light, cozy atmosphere, fantasy architecture integrated with nature",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "fashion",
+    "title": "Perfume Bottle Elegance",
+    "prompt": "An elegant perfume bottle with water droplets and flower petals, soft focus background, luxury cosmetic photography, romantic mood lighting",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "food",
+    "title": "Fresh Fruit Smoothie",
+    "prompt": "A vibrant tropical fruit smoothie in a glass, fresh fruits arranged around it, water droplets, bright natural lighting, healthy lifestyle",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "sci-fi",
+    "title": "Alien Planet Landscape",
+    "prompt": "An alien planet with purple sky and two moons, bioluminescent plants, strange rock formations, otherworldly atmosphere, science fiction concept art",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "business",
+    "title": "Team Collaboration",
+    "prompt": "Diverse business team collaborating around a table, natural interaction, modern office, warm lighting, genuine expressions, corporate culture",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "fashion",
+    "title": "Sneaker Product Shot",
+    "prompt": "A premium sneaker floating with dynamic angle, clean white background, visible texture and details, hype beast style, product photography",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "animals",
+    "title": "Wolf Pack at Dawn",
+    "prompt": "A pack of wolves howling at dawn in a misty forest clearing, golden hour lighting, atmospheric fog, wildlife photography style",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "fashion",
+    "title": "Street Style Portrait",
+    "prompt": "A street style fashion portrait, urban background, trendy outfit layers, confident pose, natural lighting, fashion week photography",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "sci-fi",
+    "title": "Quantum Computer Core",
+    "prompt": "A quantum computer core with intricate crystalline structures, glowing energy patterns, advanced technology, clean room environment, tech visualization",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "nature",
+    "title": "Cherry Blossom Garden",
+    "prompt": "A serene Japanese garden with cherry blossoms in full bloom, traditional wooden bridge over koi pond, soft pink petals falling, spring atmosphere",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "animals",
+    "title": "Arctic Fox in Snow",
+    "prompt": "A white arctic fox curled up in fresh snow, soft winter light, snowflakes falling gently, minimalist composition, serene atmosphere",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "sci-fi",
+    "title": "Space Station Interior",
+    "prompt": "Interior of a futuristic space station, large windows showing Earth and stars, holographic displays, clean white and blue design, sci-fi concept art",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "architecture",
+    "title": "Gothic Cathedral Interior",
+    "prompt": "Gothic cathedral interior with soaring vaulted ceilings, stained glass windows casting colored light, dramatic architecture, sacred atmosphere",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "nature",
+    "title": "Dramatic Thunderstorm",
+    "prompt": "A powerful thunderstorm over open plains, multiple lightning bolts striking the ground, dramatic dark clouds, nature photography, high contrast",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "architecture",
+    "title": "Ancient Temple Ruins",
+    "prompt": "Ancient temple ruins overgrown with vines and moss, morning mist, shafts of sunlight, atmospheric decay, archaeological discovery mood",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "abstract",
+    "title": "Geometric Explosion",
+    "prompt": "An explosion of colorful geometric shapes, triangles and polygons, dynamic composition, bold colors, modern abstract art style",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "sci-fi",
+    "title": "Robot Companion",
+    "prompt": "A friendly humanoid robot with glowing blue eyes, sleek white and silver design, warm expression, soft studio lighting, product photography style",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "abstract",
+    "title": "Marble Texture Waves",
+    "prompt": "Fluid marble texture with waves of gold, white and black, luxury abstract pattern, high resolution texture, premium design element",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "portraits",
+    "title": "Tribal Warrior",
+    "prompt": "A powerful tribal warrior with traditional face paint and headdress, proud expression, cultural authenticity, studio portrait lighting",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "business",
+    "title": "Product Launch Hero",
+    "prompt": "A sleek product hero image with dramatic lighting, floating on gradient background, premium feel, apple-style minimalist, product photography",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "portraits",
+    "title": "Steampunk Inventor",
+    "prompt": "A steampunk inventor wearing brass goggles and leather apron, surrounded by gears and gadgets, warm workshop lighting, Victorian aesthetic",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "food",
+    "title": "Artisan Coffee Art",
+    "prompt": "A perfect latte with intricate foam art, rustic wooden table, morning light, cafe atmosphere, overhead shot, instagram food photography",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "food",
+    "title": "Decadent Chocolate Cake",
+    "prompt": "A rich chocolate layer cake with ganache drip, berries and gold leaf decoration, dramatic dark background, professional pastry photography",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "animals",
+    "title": "Underwater Turtle",
+    "prompt": "A sea turtle swimming gracefully through crystal clear turquoise water, sunbeams filtering through the surface, coral reef in background, underwater photography style",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "animals",
+    "title": "Hummingbird and Flowers",
+    "prompt": "A vibrant hummingbird hovering near exotic tropical flowers, iridescent feathers catching the light, macro photography style, bokeh background",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "fantasy",
+    "title": "Phoenix Rising",
+    "prompt": "A phoenix rising from ashes, brilliant orange and gold flames forming wings, sparks and embers swirling, dark background, dramatic lighting",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  },
+  {
+    "category": "architecture",
+    "title": "Futuristic Skyscraper",
+    "prompt": "A twisting futuristic skyscraper with vertical gardens, sustainable design, glass and steel, blue sky backdrop, architectural visualization",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": true
+  },
+  {
+    "category": "business",
+    "title": "Professional Headshot",
+    "prompt": "A confident professional headshot with neutral gray background, perfect lighting, business attire, approachable smile, corporate portrait",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": true
+  },
+  {
+    "category": "fantasy",
+    "title": "Underwater Kingdom",
+    "prompt": "An underwater kingdom with crystal spires and coral architecture, mermaids swimming, bioluminescent fish, deep sea fantasy, magical atmosphere",
+    "negativePrompt": null,
+    "tags": null,
+    "recommendedResolution": null,
+    "recommendedAspectRatio": null,
+    "isFeatured": false
+  }
+]
