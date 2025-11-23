@@ -14,8 +14,8 @@ import { useSearchParams } from 'next/navigation';
 import { toast } from 'sonner';
 
 import { Link } from '@/core/i18n/navigation';
-import { RESOLUTION_CREDITS } from '@/lib/gemini';
-import type { AspectRatio, ImageResolution } from '@/lib/gemini';
+import { RESOLUTION_CREDITS } from '@/lib/kieai';
+import type { AspectRatio, ImageResolution } from '@/lib/kieai';
 import { LazyImage } from '@/shared/blocks/common';
 import { Button } from '@/shared/components/ui/button';
 import { Label } from '@/shared/components/ui/label';
