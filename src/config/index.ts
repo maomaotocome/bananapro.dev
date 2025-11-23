@@ -34,4 +34,7 @@ export const envConfigs = {
   google_gemini_api_base:
     process.env.GOOGLE_GEMINI_API_BASE ??
     'https://generativelanguage.googleapis.com/v1beta/models',
+  // Kie.ai API Configuration (recommended for production)
+  kieai_api_key: process.env.KIEAI_API_KEY ?? '',
+  kieai_api_base: process.env.KIEAI_API_BASE ?? 'https://api.kie.ai/api/v1',
 };

@@ -1,9 +1,9 @@
-import { getGeminiClient, RESOLUTION_CREDITS } from '@/lib/gemini';
+import { getKieAIClient, RESOLUTION_CREDITS } from '@/lib/kieai';
 import type {
   AspectRatio,
   GenerateImageRequest,
   ImageResolution,
-} from '@/lib/gemini';
+} from '@/lib/kieai';
 import { getUuid } from '@/shared/lib/hash';
 import { respData, respErr } from '@/shared/lib/resp';
 import { promptToSlug, isValidSlug } from '@/shared/lib/slugify';
@@ -93,59 +93,69 @@ export async function POST(request: Request) {
       }),
     });
 
-    // Call Gemini API to generate image
-    const geminiClient = getGeminiClient();
-    const generateRequest: GenerateImageRequest = {
-      prompt: trimmedPrompt,
-      resolution: resolution as ImageResolution,
-      aspectRatio: aspectRatio as AspectRatio,
-      numImages: 1,
+    // Create Kie.ai task (async - don't wait for completion)
+    const kieaiClient = getKieAIClient();
+    let kieaiTaskId: string | null = null;
+    let initialStatus: 'pending' | 'processing' | 'completed' | 'failed' = 'pending';
+    let metadata: any = {
+      resolution,
+      aspectRatio,
+      prompt: trimmedPrompt.substring(0, 100),
     };
 
-    let imageUrls: string[] = [];
-    let status: 'pending' | 'processing' | 'completed' | 'failed' = 'processing';
-    let errorMessage: string | null = null;
-
     try {
-      const geminiResponse = await geminiClient.generateImage(generateRequest);
+      // Only create the task on Kie.ai, don't wait for completion
+      const createResponse = await kieaiClient.createTask({
+        prompt: trimmedPrompt,
+        resolution: resolution as ImageResolution,
+        aspectRatio: aspectRatio as AspectRatio,
+        numImages: 1,
+      });
 
-      if (geminiResponse.images && geminiResponse.images.length > 0) {
-        imageUrls = geminiResponse.images.map((img) => img.url);
-        status = 'completed';
+      if (createResponse.success) {
+        kieaiTaskId = createResponse.data.taskId;
+        initialStatus = 'processing';
+        metadata.kieaiTaskId = kieaiTaskId;
+
+        console.log(`[Kie.ai] Task created: ${kieaiTaskId} for user task: ${taskId}`);
       } else {
-        status = 'failed';
-        errorMessage = 'No images returned from Gemini API';
+        initialStatus = 'failed';
+        metadata.error = 'Failed to create Kie.ai task';
       }
     } catch (apiError: any) {
-      console.error('Gemini API error:', apiError);
-      status = 'failed';
-      errorMessage = apiError.message || 'Image generation failed';
+      console.error('Failed to create Kie.ai task:', apiError);
+      initialStatus = 'failed';
+      metadata.error = apiError.message || 'API connection failed';
     }
 
-    // Create image task record
+    // Create image task record immediately (before generation completes)
     const newTask: NewImageTask = {
       id: taskId,
       userId: user.id,
       prompt: trimmedPrompt,
       resolution: resolution as ImageResolution,
       aspectRatio: aspectRatio as AspectRatio,
-      imageUrls: imageUrls.length > 0 ? JSON.stringify(imageUrls) : null,
+      imageUrls: null, // Will be updated when generation completes
       slug,
-      status,
+      status: initialStatus,
       creditsUsed: costCredits,
-      isPublic: false, // User must explicitly publish
+      isPublic: false,
       views: 0,
       likes: 0,
-      errorMessage,
+      metadata: JSON.stringify(metadata),
     };
 
     const createdTask = await createImageTask(newTask);
 
+    // Return task ID immediately - client should poll /api/nano-banana-pro/task/[id]
     return respData({
       id: createdTask.id,
       status: createdTask.status,
       slug: createdTask.slug,
-      imageUrls: imageUrls,
+      kieaiTaskId,
+      message: initialStatus === 'processing'
+        ? 'Task created successfully. Poll /api/nano-banana-pro/task/{id} for status.'
+        : 'Task creation failed. Check task status for details.',
     });
   } catch (error: any) {
     console.error('Nano Banana Pro generation error:', error);

@@ -1,8 +1,8 @@
 import { and, desc, eq, sql } from 'drizzle-orm';
 
-import { getDB } from '@/config/db';
+import { db } from '@/core/db';
 import { imageTask } from '@/config/db/schema';
-import type { ImageResolution, AspectRatio } from '@/lib/gemini';
+import type { ImageResolution, AspectRatio } from '@/lib/kieai';
 
 export type ImageTask = typeof imageTask.$inferSelect;
 export type NewImageTask = typeof imageTask.$inferInsert;
@@ -11,8 +11,7 @@ export type NewImageTask = typeof imageTask.$inferInsert;
  * Create a new image generation task
  */
 export async function createImageTask(task: NewImageTask): Promise<ImageTask> {
-  const db = await getDB();
-  const [newTask] = await db.insert(imageTask).values(task).returning();
+  const [newTask] = await db().insert(imageTask).values(task).returning();
   return newTask;
 }
 
@@ -20,8 +19,7 @@ export async function createImageTask(task: NewImageTask): Promise<ImageTask> {
  * Get image task by ID
  */
 export async function getImageTaskById(id: string): Promise<ImageTask | null> {
-  const db = await getDB();
-  const [task] = await db
+  const [task] = await db()
     .select()
     .from(imageTask)
     .where(eq(imageTask.id, id))
@@ -35,8 +33,7 @@ export async function getImageTaskById(id: string): Promise<ImageTask | null> {
 export async function getImageTaskBySlug(
   slug: string
 ): Promise<ImageTask | null> {
-  const db = await getDB();
-  const [task] = await db
+  const [task] = await db()
     .select()
     .from(imageTask)
     .where(and(eq(imageTask.slug, slug), eq(imageTask.isPublic, true)))
@@ -51,8 +48,7 @@ export async function updateImageTask(
   id: string,
   updates: Partial<NewImageTask>
 ): Promise<ImageTask | null> {
-  const db = await getDB();
-  const [updated] = await db
+  const [updated] = await db()
     .update(imageTask)
     .set(updates)
     .where(eq(imageTask.id, id))
@@ -68,8 +64,7 @@ export async function getUserImageTasks(
   limit: number = 20,
   offset: number = 0
 ): Promise<ImageTask[]> {
-  const db = await getDB();
-  return db
+  return db()
     .select()
     .from(imageTask)
     .where(eq(imageTask.userId, userId))
@@ -85,8 +80,7 @@ export async function getLatestGalleryImages(
   limit: number = 8,
   offset: number = 0
 ): Promise<ImageTask[]> {
-  const db = await getDB();
-  return db
+  return db()
     .select()
     .from(imageTask)
     .where(
@@ -107,8 +101,7 @@ export async function getMostViewedGalleryImages(
   limit: number = 20,
   offset: number = 0
 ): Promise<ImageTask[]> {
-  const db = await getDB();
-  return db
+  return db()
     .select()
     .from(imageTask)
     .where(
@@ -129,8 +122,7 @@ export async function getMostPopularGalleryImages(
   limit: number = 20,
   offset: number = 0
 ): Promise<ImageTask[]> {
-  const db = await getDB();
-  return db
+  return db()
     .select()
     .from(imageTask)
     .where(
@@ -148,8 +140,7 @@ export async function getMostPopularGalleryImages(
  * Increment view count for an image task
  */
 export async function incrementImageTaskViews(id: string): Promise<void> {
-  const db = await getDB();
-  await db
+  await db()
     .update(imageTask)
     .set({ views: sql`${imageTask.views} + 1` })
     .where(eq(imageTask.id, id));
@@ -159,8 +150,7 @@ export async function incrementImageTaskViews(id: string): Promise<void> {
  * Increment like count for an image task
  */
 export async function incrementImageTaskLikes(id: string): Promise<void> {
-  const db = await getDB();
-  await db
+  await db()
     .update(imageTask)
     .set({ likes: sql`${imageTask.likes} + 1` })
     .where(eq(imageTask.id, id));
@@ -170,8 +160,7 @@ export async function incrementImageTaskLikes(id: string): Promise<void> {
  * Check if a slug already exists
  */
 export async function isSlugExists(slug: string): Promise<boolean> {
-  const db = await getDB();
-  const [existing] = await db
+  const [existing] = await db()
     .select({ id: imageTask.id })
     .from(imageTask)
     .where(eq(imageTask.slug, slug))

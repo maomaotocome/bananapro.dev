@@ -66,7 +66,7 @@ export default async function LandingPage({
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: page.faq.items?.map((item: any) => ({
+    mainEntity: page.faq?.items?.map((item: any) => ({
       '@type': 'Question',
       name: item.question,
       acceptedAnswer: {

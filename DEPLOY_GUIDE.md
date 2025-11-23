@@ -1,139 +1,119 @@
-# 推送代码到 GitHub 并部署到 Vercel
+# Vercel 部署指南 - Banana Pro
 
-## 快速推送
+## 🚀 快速部署（3 步完成）
 
-### 步骤 1: 获取 GitHub Token
+### 前提条件
 
-1. 访问：https://github.com/settings/tokens/new
-2. 填写：
-   - **Note**: `bananapro-dev`
-   - **Expiration**: 30 days
-   - **Select scopes**: 勾选 ✅ `repo` (Full control of private repositories)
-3. 点击 **Generate token**
-4. **复制生成的 token**（格式：`ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`）
-
-### 步骤 2: 推送到 GitHub
-
-**方法 A: 使用脚本（推荐）**
-
-在终端执行：
-
-```bash
-cd /Users/yekai/Desktop/projects/bananapro-dev
-./push.sh ghp_YOUR_TOKEN_HERE
-```
-
-**替换 `ghp_YOUR_TOKEN_HERE` 为你刚才复制的 token！**
+✅ 代码已推送到 GitHub: https://github.com/maomaotocome/bananapro.dev/tree/dev
 
 ---
 
-**方法 B: 手动推送**
+## 步骤 1: 导入项目到 Vercel
 
-```bash
-cd /Users/yekai/Desktop/projects/bananapro-dev
+### 1.1 登录 Vercel
 
-# 配置带 token 的 remote URL
-git remote set-url origin https://ghp_YOUR_TOKEN@github.com/maomaotocome/bananapro.dev.git
+访问 **https://vercel.com/new**，使用 GitHub 账号登录
 
-# 推送
-git push origin dev
-```
+### 1.2 导入 GitHub 仓库
 
----
+1. 点击 **Import Git Repository**
+2. 找到 `maomaotocome/bananapro.dev`
+3. 点击 **Import**
 
-## 验证推送成功
+### 1.3 配置项目设置
 
-推送成功后，访问：
-
-https://github.com/maomaotocome/bananapro.dev/tree/dev
-
-应该能看到：
-- ✅ 最新的 2 个提交
-- ✅ 90 个文件修改
-- ✅ 13,149+ 行代码
+- **Framework Preset**: Next.js （自动检测）
+- **Root Directory**: `./` （保持默认）
+- **Build Command**: `pnpm build` （自动检测）
+- **Output Directory**: `.next` （保持默认）
+- **Install Command**: `pnpm install` （自动检测）
 
 ---
 
-## 部署到 Vercel
-
-### 步骤 1: 导入项目
-
-1. 访问：https://vercel.com/new
-2. 选择 **Import Git Repository**
-3. 找到并选择：`maomaotocome/bananapro.dev`
-4. 点击 **Import**
-
-### 步骤 2: 配置项目
-
-**Framework Preset**: Next.js
-**Root Directory**: `./` (保持默认)
-**Build Command**: `pnpm build`
-**Output Directory**: `.next` (保持默认)
-
-### 步骤 3: 配置环境变量
+## 步骤 2: 配置环境变量 ⚠️ 重要
 
 点击 **Environment Variables**，添加以下变量：
 
-#### 必需的环境变量：
+### 必需的环境变量（复制粘贴到 Vercel）
 
 ```bash
-# 数据库
+# === 数据库配置 ===
 DATABASE_URL=postgresql://postgres.uxzzswzqfkxwidhgizyc:TWVsoC4W2j3itnAJ@aws-1-us-east-2.pooler.supabase.com:6543/postgres
 DATABASE_PROVIDER=postgresql
 DB_SINGLETON_ENABLED=true
 
-# Google Gemini API（你的真实 API key）
-GOOGLE_GEMINI_API_KEY=your-google-gemini-api-key
-GOOGLE_GEMINI_MODEL=gemini-3.0-pro-image
-GOOGLE_GEMINI_API_BASE=https://generativelanguage.googleapis.com/v1beta/models
+# === Kie.ai API（推荐 - 已配置好）===
+KIEAI_API_KEY=f9887408de5dfa0205ac6afe1e3e30ed
+KIEAI_API_BASE=https://api.kie.ai/api/v1
 
-# Auth Secret（生成一个新的）
-AUTH_SECRET=<运行: openssl rand -base64 32>
+# === Auth Secret（需要生成）===
+# 在本地终端运行: openssl rand -base64 32
+# 然后复制输出的值填入下面
+AUTH_SECRET=your-generated-auth-secret-here
 
-# App URL（Vercel 自动分配的域名，首次部署后再更新）
-NEXT_PUBLIC_APP_URL=https://your-project.vercel.app
+# === App 配置 ===
 NEXT_PUBLIC_APP_NAME=Banana Pro
-
-# 主题
 NEXT_PUBLIC_THEME=default
 NEXT_PUBLIC_APPEARANCE=system
 ```
 
-#### 可选的环境变量（如果需要）：
+**⚠️ 注意：**
+- `AUTH_SECRET` 需要你在本地终端运行 `openssl rand -base64 32` 生成
+- `NEXT_PUBLIC_APP_URL` 等部署成功后再添加
 
-```bash
-# Google Analytics（已配置）
-# google_analytics_id 已在数据库中配置，无需环境变量
+### 如何添加环境变量
 
-# Email（如果使用 Resend）
-RESEND_API_KEY=re_xxxxxxxxxxxxx
+1. 在 Key 框输入变量名（如 `DATABASE_URL`）
+2. 在 Value 框输入对应的值
+3. 选择环境：**Production**, **Preview**, **Development** 都勾选
+4. 点击 **Add**
+5. 重复以上步骤添加所有变量
 
-# 支付（如果需要）
-STRIPE_SECRET_KEY=sk_xxxxxxxxxxxxx
-STRIPE_PUBLISHABLE_KEY=pk_xxxxxxxxxxxxx
-STRIPE_WEBHOOK_SECRET=whsec_xxxxxxxxxxxxx
+---
 
-# 存储（如果需要）
-AWS_ACCESS_KEY_ID=xxxxxxxxxxxxx
-AWS_SECRET_ACCESS_KEY=xxxxxxxxxxxxx
-AWS_REGION=us-east-1
-AWS_S3_BUCKET=bananapro-images
-```
+## 步骤 3: 部署项目
 
-### 步骤 4: 部署
+### 3.1 开始部署
 
-1. 点击 **Deploy**
-2. 等待 2-3 分钟完成构建
-3. 部署成功后，访问生成的 URL
+1. 确认所有环境变量已添加
+2. 点击 **Deploy** 按钮
+3. 等待构建完成（通常 2-5 分钟）
 
-### 步骤 5: 更新 APP_URL
+### 3.2 监控部署过程
 
-1. 复制 Vercel 生成的域名（如：`bananapro-dev.vercel.app`）
-2. 在 Vercel 项目设置中更新环境变量：
+你会看到实时的构建日志：
+- ✅ Installing dependencies (pnpm install)
+- ✅ Building application (pnpm build)
+- ✅ Deploying to production
+
+### 3.3 部署成功
+
+部署成功后，你会看到：
+- 🎉 Congratulations! 页面
+- 生成的域名，如：`bananapro-dev.vercel.app`
+- **Visit** 按钮可以直接访问网站
+
+---
+
+## 步骤 4: 部署后配置
+
+### 4.1 添加 APP_URL 环境变量
+
+1. 复制 Vercel 生成的域名（如 `bananapro-dev.vercel.app`）
+2. 进入 Vercel 项目 → **Settings** → **Environment Variables**
+3. 添加新变量：
    ```
    NEXT_PUBLIC_APP_URL=https://bananapro-dev.vercel.app
    ```
-3. 触发重新部署（Settings → Deployments → Redeploy）
+4. 选择所有环境（Production, Preview, Development）
+5. 点击 **Save**
+
+### 4.2 触发重新部署
+
+1. 进入 **Deployments** 标签
+2. 找到最新的部署
+3. 点击右侧的 **⋮** → **Redeploy**
+4. 选择 **Use existing Build Cache** → **Redeploy**
 
 ---
 

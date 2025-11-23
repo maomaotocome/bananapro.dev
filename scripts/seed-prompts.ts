@@ -3,7 +3,7 @@
  * Run with: npx tsx scripts/seed-prompts.ts
  */
 
-import { getDB } from '@/config/db';
+import { db } from '@/core/db';
 import { promptTemplate } from '@/config/db/schema';
 import { getUuid } from '@/shared/lib/hash';
 
@@ -382,10 +382,8 @@ const PROMPT_TEMPLATES = [
 async function seedPrompts() {
   console.log('Starting prompt template seeding...');
 
-  const db = await getDB();
-
   // Check if prompts already exist
-  const existing = await db.select().from(promptTemplate).limit(1);
+  const existing = await db().select().from(promptTemplate).limit(1);
   if (existing.length > 0) {
     console.log('Prompts already exist. Skipping seed.');
     return;
@@ -401,9 +399,10 @@ async function seedPrompts() {
     likes: Math.floor(Math.random() * 100),
     uses: Math.floor(Math.random() * 500),
     isFeatured: template.isFeatured,
+    status: 'active',
   }));
 
-  await db.insert(promptTemplate).values(prompts);
+  await db().insert(promptTemplate).values(prompts);
 
   console.log(`Successfully seeded ${prompts.length} prompt templates!`);
 }

@@ -66,6 +66,7 @@ async function testGA4Config() {
       if (gaProvider.configs.gaId === testMeasurementId) {
         console.log('✓ Measurement ID matches!');
       } else {
+        // @ts-ignore
         console.error(`✗ Measurement ID mismatch! Expected: ${testMeasurementId}, Got: ${gaProvider.configs.gaId}`);
         process.exit(1);
       }
