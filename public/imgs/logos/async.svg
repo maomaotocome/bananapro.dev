@@ -1,0 +1,8 @@
+<svg width="160" height="48" viewBox="0 0 160 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="48" rx="12" fill="#0D1B2A"/>
+  <path d="M32 14L52 24L32 34V14Z" fill="#38F2FF"/>
+  <path d="M62 14L82 24L62 34V14Z" fill="#A8FFEF" opacity="0.8"/>
+  <text x="96" y="27" font-family="Inter, 'JetBrains Mono', sans-serif" font-size="15" font-weight="600" fill="#D8F9FF">
+    ASYNC
+  </text>
+</svg>

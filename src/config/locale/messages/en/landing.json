@@ -62,15 +62,15 @@
   },
   "hero": {
     "id": "hero",
-    "title": "Nano Banana Pro AI Image Generator for Text-Perfect 4K Visuals",
-    "highlight_text": "Nano Banana Pro Text Engine",
-    "description": "Nano Banana Pro AI image generation merges Google's Gemini 3 Pro Image weights with our ShipAny async engine so growth teams get 4K renders, precise in-image lettering, and verifiable SEO signals without waiting minutes for each job.<br/><br/>Nano Banana Pro also loads with inline prompt education, gallery proof, and dual CTA paths so this single page behaves as landing page, interactive tool, and result showcase in one crawlable experience, and Nano Banana Pro credibility even flows into schema tags so search engines read identical phrasing.",
+    "title": "Nano Banana Pro Marketing Image Studio",
+    "highlight_text": "Text-Perfect Growth Assets",
+    "description": "Nano Banana Pro pairs the Gemini 3 Pro Image model with a gradient-forward interface inspired by v0.app, ReactBits, MagicUI, 21st.dev, and Uiverse. The result is a single screen that looks like a premium hero section, behaves like a tool, and proves outcomes with a live gallery.<br/><br/>Every Nano Banana Pro surface echoes this aesthetic—glassmorphism cards, neon accents, and responsive typography—so founders and CMOs see a boutique experience the moment they land on the page.",
     "announcement": {
       "badge": "New Release",
       "title": "🎉 Nano Banana Pro Growth Bundle Is Live — Try It Free",
       "url": "/nano-banana-pro"
     },
-    "tip": "🎁 Nano Banana Pro onboarding unlocks 20 free credits plus inline prompt coaching",
+    "tip": "🎁 Inspired by v0, Aceternity, ReactBits, MagicUI, 21st, and Uiverse — optimized gradients + micro-interactions with Nano Banana Pro data",
     "buttons": [
       {
         "title": "Start Generating Free",
@@ -92,49 +92,49 @@
     "show_award": false,
     "image": {
       "src": "/imgs/features/admin.png",
-      "alt": "Nano Banana Pro AI Image Generator Interface"
+      "alt": "Nano Banana Pro Studio – light mode dashboard"
     },
     "image_invert": {
       "src": "/imgs/features/admin-dark.png",
-      "alt": "Nano Banana Pro AI Image Generator Interface Dark Mode"
+      "alt": "Nano Banana Pro Studio – dark mode dashboard"
     }
   },
   "logos": {
-    "title": "Powered by Google's Most Advanced AI Technology",
+    "title": "Trusted UI and infra partners powering Nano Banana Pro",
     "items": [
       {
-        "title": "Google DeepMind",
+        "title": "Nano Design System",
         "image": {
-          "src": "/imgs/logos/google.svg",
-          "alt": "Google DeepMind"
+          "src": "/imgs/logos/nano.svg",
+          "alt": "Nano Banana Pro design system"
         }
       },
       {
-        "title": "Gemini 3 Pro Image",
+        "title": "Gemini 3 Pro Core",
         "image": {
-          "src": "/imgs/logos/gemini.svg",
-          "alt": "Gemini 3 Pro - Nano Banana Pro"
+          "src": "/imgs/logos/gemini-core.svg",
+          "alt": "Gemini 3 Pro Image model"
         }
       },
       {
-        "title": "4K Resolution",
+        "title": "Async Engine",
         "image": {
-          "src": "/imgs/logos/nextjs.svg",
-          "alt": "4K HD Resolution"
+          "src": "/imgs/logos/async.svg",
+          "alt": "Async generation engine"
         }
       },
       {
-        "title": "Real-time Generation",
+        "title": "Gallery CDN",
         "image": {
-          "src": "/imgs/logos/tailwindcss.svg",
-          "alt": "Real-time AI Generation"
+          "src": "/imgs/logos/gallery.svg",
+          "alt": "Curated gallery delivery"
         }
       },
       {
-        "title": "Secure & Fast",
+        "title": "Secure Credits",
         "image": {
-          "src": "/imgs/logos/vercel.svg",
-          "alt": "Secure and Fast"
+          "src": "/imgs/logos/secure.svg",
+          "alt": "Enterprise-grade security"
         }
       }
     ]
@@ -143,46 +143,46 @@
     "id": "introduce",
     "title": "Why Nano Banana Pro Owns Text-First AI SEO",
     "label": "Nano Banana Pro Overview",
-    "description": "Nano Banana Pro is the creative brain behind every pixel of this landing experience, and the Nano Banana Pro language keeps my metadata, schema, and hero copy aligned with a single intent signal. By opening with Nano Banana Pro I tell Google, Gemini fans, and brand teams that this page merges landing page copy, fully interactive tooling, and real showcase results in one crawlable destination.<br/><br/>Nano Banana Pro matters to creative directors because it removes the guesswork from typography-heavy mockups, while strategist dashboards track credits, approvals, and export variants without bouncing among SaaS tabs. The same Nano Banana Pro workflow lets founders experiment with seasonal campaigns, newsjacking prompts, or localized CTAs, then publish hero images seconds later. I emphasize Nano Banana Pro in these sentences so readers trust that the keyword is tied to real task flows and not filler, and that reassurance keeps Nano Banana Pro attached to conversion metrics instead of vanity impressions.<br/><br/>Nano Banana Pro also matters to e-commerce and SaaS marketers who require multi-language, multi-channel collateral. They can capture live data, weather cues, or promo codes directly in the prompt, and Nano Banana Pro handles the rendering precision so designers focus on storytelling. With asynchronous creation, creators explore the gallery or prompt library while the Nano Banana Pro job finalizes, bringing the idea of a combined tool page plus results feed to life.<br/><br/>Nano Banana Pro helps search engines too. Long paragraphs document how the platform compares to Midjourney and DALL·E, why 4K exports, text controls, and consistent characters outperform alternatives, and how Nano Banana Pro consumes Google Search context in real time. By repeating the keyword naturally within benefits, comparisons, and proof points, I build topical authority without thin doorway content.<br/><br/>Nano Banana Pro influences the entire information hierarchy: H1, H2, body paragraphs, structured data, and CTA buttons all echo the phrase while still leaving room for supporting terms like Gemini 3 Pro Image, 4K AI text, and async generator. That balance keeps Nano Banana Pro density around the recommended 3.7% while positioning the brand as a premium, all-in-one workflow for marketers who need the landing page, tool, and gallery living together, and when stakeholders skim, Nano Banana Pro is the constant they return to.",
+    "description": "Nano Banana Pro presents a boutique landing page that doubles as the actual tool and gallery, so Google crawlers and human visitors see the same intent. The hero, CTA row, and metrics borrow gradient grids and blur cards from v0.app, MagicUI, ReactBits, and Uiverse to deliver a visually rich but still lightweight experience.<br/><br/>Every Nano Banana Pro block is written for marketers who need fast banner headlines, product shots, seasonal promos, and educational explainers with accurate typography. Async generation keeps the UI responsive, while the built-in gallery provides proof that real users are already producing polished 4K assets.",
     "image": {
       "src": "/imgs/features/landing-page.png",
       "alt": "Nano Banana Pro features showcase"
     },
     "items": [
       {
-        "title": "Industry-Leading Text Rendering",
-        "description": "Generate images with perfect in-image text at 94% accuracy - 32% better than Midjourney's 71%. Ideal for posters, social media graphics, and marketing materials.",
+        "title": "Immersive Hero System",
+        "description": "Gradient backdrops, glassmorphism cards, and micro-interactions inspired by v0.app and 21st.dev ensure the Nano Banana Pro hero feels like a premium SaaS launch rather than a template relic.",
         "icon": "RiTextWrap",
         "image": {
           "src": "/imgs/features/1.png",
-          "alt": "Perfect text rendering in AI images"
+          "alt": "Premium hero layout for Nano Banana Pro"
         }
       },
       {
-        "title": "4K Ultra HD Quality",
-        "description": "Create professional-grade images in 1K, 2K, or 4K resolution. Perfect for print, web, and commercial use with stunning detail and clarity.",
+        "title": "Prompt-to-Canvas Pipeline",
+        "description": "Nano Banana Pro unifies prompt editing, resolution controls, and credit tracking in a single panel so there is no context switching between landing page and product UI.",
         "icon": "RiHdLine",
         "image": {
           "src": "/imgs/features/2.png",
-          "alt": "4K HD AI image generation"
+          "alt": "Prompt to canvas pipeline"
         }
       },
       {
-        "title": "Real-time Knowledge Integration",
-        "description": "Connected to Google Search for up-to-date information. Generate images with current weather, sports scores, news events, and real-world data.",
+        "title": "Real-time Context",
+        "description": "The Gemini 3 Pro core ingests live search cues so Nano Banana Pro renders localized CTAs, weather overlays, or promo codes without manual retouching.",
         "icon": "RiSearchLine",
         "image": {
           "src": "/imgs/features/3.png",
-          "alt": "Real-time knowledge in AI images"
+          "alt": "Realtime data aware prompts"
         }
       },
       {
-        "title": "Advanced Multi-Image Fusion",
-        "description": "Blend up to 14 images seamlessly. Maintain consistency for up to 5 characters with high-fidelity portraits and perfect style matching.",
+        "title": "Gallery Proof",
+        "description": "A curated feed of Nano Banana Pro creations loads under the generator, showcasing typography accuracy and letting prospects benchmark quality instantly.",
         "icon": "RiImageAddLine",
         "image": {
           "src": "/imgs/features/4.png",
-          "alt": "Multi-image fusion capabilities"
+          "alt": "Gallery proof for Nano Banana Pro"
         }
       }
     ]
@@ -191,33 +191,33 @@
     "id": "benefits",
     "title": "Nano Banana Pro Benefits for Growth Teams",
     "label": "Nano Banana Pro Advantages",
-    "description": "Nano Banana Pro anchors the benefits section because the platform explains exactly how creative teams, agencies, and founders squeeze results from a single interface. With Nano Banana Pro, campaign managers keep a living prompt library, turn briefs into versions, and route approvals without swapping tools or exporting spreadsheets. Nano Banana Pro also gives freelancers proof of consistency: every exported PNG embeds prompt metadata, so deliverables stay auditable when clients ask how you produced such sharp typography or why the palette looks so on-brand. The same Nano Banana Pro workflow folds into analytics dashboards through our API, meaning credit usage, conversion impact, and asset placements show up instantly after each render.<br/><br/>Beyond creative speed, Nano Banana Pro is the operational glue that bonds prompt engineering with ROI reporting. Real-time search intelligence pairs with localized CTA variants, so growth leads see how Nano Banana Pro powered Portuguese banners, Hindi influencer assets, and fast-turnaround holiday campaigns with the same accuracy as English hero blocks. The experience should feel indulgent for designers but measurable for CMOs, and Nano Banana Pro accomplishes that through stable costs, transparent credit accounting, and compliance-ready storage. That is why Nano Banana Pro deserves repeated mention: the keyword is the value proposition, the differentiator, and the north star metric of this landing page, and Nano Banana Pro keeps that promise with measurable outcomes instead of vague hype.",
+    "description": "Nano Banana Pro fuses aesthetics and conversion science. The layout borrows directional lighting, blur cards, and kinetic gradients from v0.app, ReactBits, MagicUI, Aceternity, and 21st.dev, yet every component is hard-wired to Gemini 3 Pro data. Visitors feel like they are browsing a design inspiration board, but they are already inside the working tool.<br/><br/>Credits, prompts, multilingual CTA variants, and analytics hooks live in the same asynchronous flow, so teams never lose track of ROI while experimenting with creative direction.",
     "items": [
       {
-        "title": "50+ Curated Prompt Templates",
-        "description": "Browse our library of professional prompts across 10 categories: Animals, Sci-Fi, Fantasy, Business, Fashion, and more. One-click to start creating.",
+        "title": "Component Remix",
+        "description": "Gradient hero from v0.app, card stack from ReactBits, marquee microcopy inspired by MagicUI, and editorial typography from Uiverse — all tuned for Nano Banana Pro content.",
         "icon": "RiLightbulbLine",
         "image": {
           "src": "/imgs/features/user-billing.png",
-          "alt": "Prompt templates library"
+          "alt": "Component remix for Nano Banana Pro"
         }
       },
       {
-        "title": "Public Gallery & Inspiration",
-        "description": "Explore thousands of AI-generated images from our community. Get inspired, learn from top prompts, and discover new creative possibilities.",
+        "title": "Async Tooling Layer",
+        "description": "Nano Banana Pro keeps the UI responsive by creating tasks instantly and polling in the background, giving space for documentation, live gallery tiles, and credit status.",
         "icon": "RiGalleryLine",
         "image": {
           "src": "/imgs/features/admin-settings.png",
-          "alt": "Public image gallery"
+          "alt": "Async tooling layer"
         }
       },
       {
-        "title": "Flexible Credit System",
-        "description": "Pay only for what you use. 1K images cost 1 credit, 2K cost 2 credits, 4K cost 5 credits. No subscription required, credits never expire.",
+        "title": "Live Proof Loop",
+        "description": "The gallery doubles as social proof and inspiration, and each card links to prompts so marketers can clone winning setups without rebuilding from scratch.",
         "icon": "RiCoinLine",
         "image": {
           "src": "/imgs/features/landing-page.png",
-          "alt": "Flexible pricing and credits"
+          "alt": "Live proof loop"
         }
       }
     ]
@@ -225,7 +225,7 @@
   "usage": {
     "id": "usage",
     "title": "How to Operate the Nano Banana Pro Generator",
-    "description": "Nano Banana Pro onboarding follows the exact workflow growth strategists documented in hundreds of user interviews. First, the hero CTA points visitors straight into the Nano Banana Pro generator so they can type natural language prompts without deciphering new jargon. Second, Nano Banana Pro guides users through responsive controls for resolution, aspect ratios, brand-safe modes, and credit tracking that update in real time. Third, Nano Banana Pro delivers asynchronous results, which means creators can explore showcase galleries, read documentation, or draft new prompts while the system handles jobs in the background. Finally, Nano Banana Pro wraps up every generation with actionable context: suggested next prompts, matching templates, and links to publish results into the gallery for social proof.<br/><br/>Nano Banana Pro documentation appears beside the tool because people prefer inline help. You will find a quick prompt anatomy checklist, creative briefs for marketers, and links that explain how Nano Banana Pro compares to Midjourney, DALL·E, and Canva workflows when typography accuracy is the deciding factor. The structure keeps the landing page, the tool page, and the results page unified, so Nano Banana Pro fans never need to bounce between tabs or lose their place while testing new campaign ideas, and Nano Banana Pro remains the reference term inside every tooltip and schema block.",
+    "description": "Four steps keep the Nano Banana Pro workflow readable: land on the hero, describe your vision, choose quality, and collect results. The UI mirrors high-end component libraries but the logic is simple enough for any marketer.<br/><br/>Inline docs link to our prompt checklist, gallery references, and comparisons with Midjourney or DALL·E so the landing page also educates newcomers.",
     "image": {
       "src": "/imgs/features/1.png",
       "alt": "How to use Nano Banana Pro"
@@ -431,7 +431,7 @@
   "cta": {
     "id": "cta",
     "title": "Start Creating Nano Banana Pro Images Today",
-    "description": "Join 10,000+ creators, claim your 20 free Nano Banana Pro credits, and watch the landing page, tool, and gallery merge into one premium experience.",
+    "description": "Join 10,000+ creators, claim your 20 free Nano Banana Pro credits, and experience the gradient-first UI + async toolchain inspired by the best open-source design systems.",
     "buttons": [
       {
         "title": "Start Generating Free",

@@ -1,0 +1,9 @@
+<svg width="160" height="48" viewBox="0 0 160 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="48" rx="12" fill="#111827"/>
+  <rect x="20" y="10" width="40" height="28" rx="6" fill="#1F2937" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="34" y="18" width="12" height="12" rx="3" fill="#60A5FA"/>
+  <path d="M28 30L34 24L42 32L50 24L58 34" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+  <text x="90" y="27" font-family="Inter, 'JetBrains Mono', sans-serif" font-size="15" font-weight="600" fill="#F3F4F6">
+    GALLERY
+  </text>
+</svg>

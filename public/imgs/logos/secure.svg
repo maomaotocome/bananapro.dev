@@ -1,0 +1,15 @@
+<svg width="160" height="48" viewBox="0 0 160 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="48" rx="12" fill="#0F172A"/>
+  <path d="M36 12L56 18V28C56 33.5228 52.4183 38.8173 46 40C39.5817 38.8173 36 33.5228 36 28V12Z" fill="url(#secureGradient)"/>
+  <path d="M34 16L56 22" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34 20L56 26" stroke="#C084FC" stroke-width="2" stroke-linecap="round"/>
+  <text x="86" y="28" font-family="Inter, 'JetBrains Mono', sans-serif" font-size="15" font-weight="600" fill="#E0E7FF">
+    SECURE
+  </text>
+  <defs>
+    <linearGradient id="secureGradient" x1="36" y1="12" x2="56" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+</svg>
